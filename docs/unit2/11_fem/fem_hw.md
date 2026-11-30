@@ -107,7 +107,7 @@ Enter your answer in part (b) of the answer sheet.
 
 Switch to **FEM**. Build a mesh at a target element size of 2 m (untick **Auto-size from geometry** first) and run FEM; note the number of elements and the factor of safety. Repeat at 1 m and at 0.7 m. The 0.7 m run takes a few minutes.
 
-What did refining the mesh change, and why? Which size would you use? Save a PNG of the shear strain at failure on your finest mesh, beside Spencer's critical circle. How do your numbers compare with Spencer's and with Torggler's 1.111?
+What did refining the mesh change, and why? Which size would you use? Save a PNG of the shear strain at failure on your finest mesh, and another of Spencer's critical circle from part (b), so the two surfaces can be compared. How do your numbers compare with Spencer's and with Torggler's 1.111?
 
 Enter your answers in part (c) of the answer sheet.
 

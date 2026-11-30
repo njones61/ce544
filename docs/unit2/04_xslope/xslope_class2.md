@@ -24,7 +24,7 @@ Solution: [xslope_method_slices_problem.xlsx](files/xslope_method_slices_problem
 
 ![eight_layers.png](images/eight_layers.png){width="960"}
 
-Put the toe at (0, 0), and extend the section 60 ft to the left of the toe and 75 ft to the right of the crest. The piezometric line is at elevation −2. The layers with $S_u$ take **u** = `none`, and the others take `piezo`.
+Put the toe at (0, 0), and extend the section 60 ft to the left of the toe and 75 ft to the right of the crest. The piezometric line is at elevation −2. Soil 1 and the layers with $S_u$ take **u** = `none`, and the others take `piezo`. Soil 1 lies above the water, so its choice doesn't change F.
 
 1) Run a search from a starting circle at Xo = 22.5, Yo = 40, Depth = 0, and another from the same center with Depth = −17. Do they agree?
 
