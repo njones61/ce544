@@ -1,6 +1,6 @@
 # Homework - Soldier Pile and Tieback Wall
 
-This wall is the example in the manual for SNAILZ, Caltrans's program for soil nail and tieback walls, and Rocscience reproduces it as problem 49 of the Slide2 verification manual. A 30 ft cut at the toe of a two-layer slope is held by a soldier pile wall with two rows of grouted tiebacks. In this homework you will model both kinds of support in XSLOPE Studio, the tiebacks as reinforcement lines and the soldier piles as a pile line, and compare your results with the two programs. The data are in feet and pounds, as published.
+This wall is based on the example in the manual for SNAILZ, Caltrans's program for soil nail and tieback walls, which Rocscience reproduces as problem 49 of the Slide2 verification manual and [Tutorial LEM-9](https://xslope.org/en/latest/tutorials/lem09_tieback_wall/){:target="_blank"} works through. A 30 ft cut at the toe of a two-layer slope is held by a soldier pile wall with two rows of grouted tiebacks. The cut, the soils, the soldier piles, and the slip surface are the manual's, but the tiebacks are a different design. In this homework you will model both kinds of support in XSLOPE Studio, the tiebacks as reinforcement lines and the soldier piles as a pile line, and compare your design with the manual's. The data are in feet and pounds.
 
 ![soldier_wall.png](images/soldier_wall.png){width="800"}
 
@@ -12,7 +12,7 @@ Record your answers on this answer sheet, which has a section for each part:
 
 [soldier_wall_answers.docx](files/soldier_wall_answers.docx)
 
-Open the Excel file in XSLOPE Studio with **File → Open**. The non-circular surface table holds the manual's slip surface, a wedge from the toe of the wall at (0, 0) through (37, 33.6) to the ground near (60, 66). To find the factor of safety on that surface, choose **Run LEM…** with **Analysis** set to **Single surface** and **Surface** to **Non-circular**, and keep the model's 60 slices. The dialog runs one **Method** at a time, so each part that asks for Janbu (Corrected) and Spencer takes two runs. SNAILZ analyzes wedges by force equilibrium, so Janbu's method is the closer comparison.
+Open the Excel file in XSLOPE Studio with **File → Open**. The non-circular surface table holds the manual's slip surface, a wedge from the toe of the wall at (0, 0) through (37, 33.6) to the ground near (60, 66). To find the factor of safety on that surface, choose **Run LEM…** with **Analysis** set to **Single surface** and **Surface** to **Non-circular**, and keep the model's 60 slices. The dialog runs one **Method** at a time, so each part that asks for Janbu (Corrected) and Spencer takes two runs. SNAILZ analyzes wedges by force equilibrium, as Janbu's method does, so the references for this wall report Janbu (Corrected).
 
 **(a) The cut without support**
 
@@ -20,34 +20,34 @@ What is the factor of safety on the manual's surface by Janbu (Corrected), and b
 
 **(b) The tiebacks**
 
-Each tieback starts at its head on the wall at x = 0 and runs 25° below horizontal. The tiebacks in each row are 8 ft apart along the wall.
+Each tieback starts at its head on the wall at x = 0 and runs 20° below horizontal. The tiebacks in each row are 10 ft apart along the wall.
 
 | Row | Head elevation (ft) | Length (ft) | Tensile capacity (lb) |
 |:---:|:-------------------:|:-----------:|:---------------------:|
-| Upper | 20 | 35 | 120,345 |
-| Lower | 8 | 33 | 164,217 |
+| Upper | 20 | 40 | 170,000 |
+| Lower | 8 | 36 | 220,000 |
 
-The grout bond develops 13,572 lb per foot of tieback. How long a bond does each tieback need to develop its full tensile capacity? What force per foot of wall can each row give?
+The grout bond develops 12,000 lb per foot of tieback. How long a bond does each tieback need to develop its full tensile capacity? What force per foot of wall can each row give?
 
 Add the two rows in the **Reinforcement lines** editor:
 
 | Parameter | Value |
 |-----------|-------|
 | End 1 (the head) | (0, 20) and (0, 8) |
-| End 2 | x = L cos 25°, y = head − L sin 25°, where L is the length |
+| End 2 | x = L cos 20°, y = head − L sin 20°, where L is the length |
 | Type | Tieback |
 | Tmax | the tensile capacity, in lb |
-| Spacing | 8 |
+| Spacing | 10 |
 | Lp1 | 0, since the wall holds the head of each tieback: its bearing plate is as strong as the steel, so the full force is available right at the face |
 | Lp2 | the bond length you computed |
 
-Find the factor of safety on the manual's surface again, by Janbu (Corrected) and by Spencer's method. Read the **Log**: what limits the force each row gives the surface? Enter your answers in part (b) of the answer sheet.
+Find the factor of safety on the manual's surface again, by Janbu (Corrected) and by Spencer's method. Read the table of reinforcement forces at the crossings, under the plot: what limits the force each row gives the surface? Enter your answers in part (b) of the answer sheet.
 
 **(c) The soldier piles**
 
 Slide2 models the soldier piles as a pile line on the face of the wall that resists 5,900 lb of shear per foot of wall wherever a slip surface crosses it. Add them in the **Piles** editor as one line from (0, 30) to (0, −7), with **H** = 5900, **S** = 1, and **Appl** Active.
 
-Find the factor of safety on the manual's surface by Janbu (Corrected) and by Spencer's method. Slide2 reports F = 1.479 by Janbu (Corrected), and SNAILZ reports 1.52. How do your results compare? Enter your answers in part (c) of the answer sheet.
+Find the factor of safety on the manual's surface by Janbu (Corrected) and by Spencer's method. Tutorial LEM-9 runs the manual's own design on this surface, with tiebacks 35 and 33 ft long, 25° below horizontal, and 8 ft apart, which give 15,043 and 20,527 lb per foot of wall. It reports F = 1.469 by Janbu (Corrected) and 1.439 by Spencer's method. How do your results compare, and what in the two designs accounts for the difference? Enter your answers in part (c) of the answer sheet.
 
 **(d) Which support does more?**
 
@@ -75,7 +75,7 @@ Save your model with both supports with **File → Save As**, and save the fille
 |----------|:------:|
 | Part A: Factor of safety without support, by Janbu (Corrected) and Spencer | 3 |
 | Part B: Bond lengths, force per foot of wall, F with the tiebacks, and what limits each row | 8 |
-| Part C: F with both supports, compared with Slide2 and SNAILZ | 6 |
+| Part C: F with both supports, compared with the manual's design | 6 |
 | Part D: The table of four cases, which support does more, and Spencer on the piles alone | 7 |
 | Part E: Both searches, and whether either finds a more critical surface | 6 |
 

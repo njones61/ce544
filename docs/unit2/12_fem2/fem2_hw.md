@@ -8,13 +8,13 @@ Record your answers on this answer sheet, which has a section for each problem:
 
 ## Problem 1 - A Block Wall
 
-A wall of six dry-stacked concrete blocks, 3.6 m high, retaining granular fill. Each contact is a joint with no cohesion: the base, the back face against the fill, and the five joints between courses.
+A wall of six dry-stacked concrete blocks, 3.6 m high, retaining granular fill. Each contact is a joint with no cohesion: the base (φ = 28°), the back face against the fill (φ = 24°), and the five joints between courses (φ = 35°).
 
 ![block_wall.png](images/block_wall.png){width="971"}
 
 Open this file in XSLOPE Studio: [xslope_block_wall.xlsx](files/xslope_block_wall.xlsx)
 
-**(a)** Switch to **FEM**. Click **Run → Build Mesh…**, set **Target element size** to 0.8, untick **Refine thin zones**, and click **Build**. Click **Run → Run FEM…**, set **Max iterations per trial** to 100,000, leave **Failure criterion** on **Hybrid**, and click **Run**. The run takes about seven minutes. What is F? Save a PNG of the deformed wall at failure.
+**(a)** Switch to **FEM**. Click **Run → Build Mesh…**, set **Target element size** to 0.8, untick **Refine thin zones**, and click **Build**. Click **Run → Run FEM…**, set **Max iterations per trial** to 100,000, leave **Failure criterion** on **Hybrid**, and click **Run**. The run takes about seven minutes. What is F? Set **Plot type** to **Deformed mesh** and save a PNG of the deformed wall at failure.
 
 **(b)** Click **1D Details…** and set **Field state** to **Last converged**. What is the largest slip on the back face, on the base, and on the course joints?
 
@@ -36,7 +36,7 @@ The blocky mass, as XSLOPE draws its inputs:
 
 Open these files in XSLOPE Studio: [xslope_rock_columns.xlsx](files/xslope_rock_columns.xlsx) and [xslope_rock_blocks.xlsx](files/xslope_rock_blocks.xlsx)
 
-**(a)** Open the columns. Switch to **FEM**, build a mesh at a target size of 1.5, then run FEM with **Max iterations per trial** at 100,000 and **Failure criterion** on **Hybrid** (about two minutes). What is F? Set **Field state** to **Last converged** and save a PNG of the deformed blocks.
+**(a)** Open the columns. Switch to **FEM**, build a mesh at a target size of 1.5, then run FEM with **Max iterations per trial** at 100,000 and **Failure criterion** on **Hybrid** (about two minutes). What is F? Set **Plot type** to **Deformed mesh** and **Field state** to **Last converged**, and save a PNG of the deformed blocks.
 
 **(b)** Repeat (a) with the blocky mass (about five minutes).
 
