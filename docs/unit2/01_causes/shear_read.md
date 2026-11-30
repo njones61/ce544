@@ -2,9 +2,9 @@
 
 Parts 3 and 4 of the causes of slope failure lecture review shear strength: effective stress, drained and undrained behavior, the failure envelope and Mohr's circle at failure, triaxial tests, undrained strength with depth, and peak and residual strength. The lecture closes with short-term and long-term stability and the four conditions a stability analysis checks, with the strength each one uses.
 
-## Reading
+## Optional Reading
 
-Read the following chapters of the textbook:
+The lecture covers what you need. For more depth, these chapters of the textbook cover the same material:
 
 [Chapter 3 - Soil Mechanics Principles](https://ebookcentral.proquest.com/lib/byu/reader.action?docID=7104230&ppg=35){:target="_blank"}
 
