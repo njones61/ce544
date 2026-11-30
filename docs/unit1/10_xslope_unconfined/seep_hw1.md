@@ -14,7 +14,7 @@ The dam sits on an impermeable base, with 8 m of water against the upstream face
 
 Use the following properties for the fill:
 
-|  Soil Layer   | K1 [m/day] | K2 [m/day] | $\alpha$   | kr0    | h0 |
+|  Soil Layer   | k1 [m/day] | k2 [m/day] | $\alpha$   | kr0    | h0 |
 |:-------------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 |     Fill      |    0.02    |    0.02    |    0       |   0.001 | -1 |
 
@@ -29,13 +29,13 @@ Write a short paragraph explaining why the two solutions differ. Enter your tabl
 
 ## Problem 2 - Compacted Fill
 
-Fill is compacted in lifts, so it is usually more conductive horizontally than vertically. Keep K2 = 0.02 m/day, and run the model with each of the following values of K1:
+Fill is compacted in lifts, so it is usually more conductive horizontally than vertically. Keep k2 = 0.02 m/day, and run the model with each of the following values of k1:
 
->>K1 = 0.02 m/day (K1/K2 = 1)<br>
-K1 = 0.08 m/day (K1/K2 = 4)<br>
-K1 = 0.18 m/day (K1/K2 = 9)
+>>k1 = 0.02 m/day (k1/k2 = 1)<br>
+k1 = 0.08 m/day (k1/k2 = 4)<br>
+k1 = 0.18 m/day (k1/k2 = 9)
 
-Make a table showing the flow rate and the height of the exit point for each value of K1. Write a short paragraph describing how each one changes as K1 increases. Enter your table and paragraph in Problem 2 of the answer sheet.
+Make a table showing the flow rate and the height of the exit point for each value of k1. Write a short paragraph describing how each one changes as k1 increases. Enter your table and paragraph in Problem 2 of the answer sheet.
 
 ## Submission
 
@@ -60,6 +60,6 @@ Upload the zip archive to Canvas.
 | Boundary conditions appropriately selected (head of 8 m upstream, exit face downstream) |   4    |
 | Problem 1 table compares flow rate and exit point height with the analytical solution |   6    |
 | Problem 1 paragraph explains the difference                              |   4    |
-| Problem 2 table shows flow rate and exit point height for all three values of K1 |   6    |
-| Problem 2 paragraph describes how the flow rate and exit point change with K1 |   4    |
+| Problem 2 table shows flow rate and exit point height for all three values of k1 |   6    |
+| Problem 2 paragraph describes how the flow rate and exit point change with k1 |   4    |
 | **Total**                                                                | **30** |

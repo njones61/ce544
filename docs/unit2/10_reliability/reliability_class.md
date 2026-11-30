@@ -13,7 +13,7 @@ Python starter file: <a href="https://colab.research.google.com/github/njones61/
 
 1. Compute the mean, the standard deviation, and the COV. Is the COV inside Table 13.4's range for undrained strength?
 
-2. Estimate σ from the range (highest minus lowest) with the 3σ rule (range/6) and with N = 4 (range/4). Which is closer to step 1?
+2. Estimate σ from the range (highest minus lowest) with the 3σ rule (range/6) and with the Nσ rule at Nσ = 4 (range/4). Which is closer to step 1?
 
 3. Duncan (2000) found F = 1.17 and $COV_F$ = 16% for the LASH trench, cut in this Bay Mud. Compute $\beta_{LN}$ and $P_f$:
 
@@ -25,7 +25,7 @@ Solution: [reliability_calc_KEY.xlsx](files/reliability_calc_KEY.xlsx) and <a hr
 
 **1.** Mean 0.2165 tsf, σ = 0.0331 tsf, COV = 15.3%, near the low end of Table 13.4's 13% to 40%.
 
-**2.** The range is 0.11 tsf: 0.0183 tsf by the 3σ rule and 0.0275 tsf by N = 4. Twenty values span only 3.3σ, not 6σ, so the 3σ rule underestimates σ. N = 4 is closer, and more conservative.
+**2.** The range is 0.11 tsf: 0.0183 tsf by the 3σ rule and 0.0275 tsf with Nσ = 4. Twenty values span only 3.3σ, not 6σ, so the 3σ rule underestimates σ. Nσ = 4 is closer, and more conservative.
 
 **3.** $\beta_{LN}$ = 0.908 and $P_f$ = 18.2%, Duncan's 18%.
 

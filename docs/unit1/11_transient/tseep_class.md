@@ -37,11 +37,11 @@ Then reopen **Seep BC**, select the reservoir head, set its **Type** to `reservo
 
 ## Part 4 - Run and Read the Frames
 
-Run the analysis again with **Run type** set to **Transient**. Step through the frames with the play bar. At day 47, when the pool reaches elevation 2, record the elevation of the water table (the phreatic surface) in the middle of the core, at x = 54.5 m, and in the upstream shell at x = 30 m. Use the zoom tool to read them to the nearest 0.1 m. Record the outflow from the plot title.
+Run the analysis again with **Run type** set to **Transient**. Step through the frames with the play bar. At day 47, when the pool reaches elevation 2, record the elevation of the water table (the phreatic surface) in the middle of the core, at x = 54.5 m, and in the upstream shell at x = 30 m. Use the zoom tool to read them to the nearest half meter. Record the outflow from the plot title.
 
 ## Part 5 - A Faster Drawdown
 
-Change the last row of the `pool` series to (12, 2), so the pool falls 16 m in 10 days, and add 12 to the extra save times. Run it again and record the same values at day 12, the end of this drawdown.
+Change the last row of the `pool` series to (12, 2), so the pool falls 16 m in 10 days, (day 12 is a breakpoint, so it is saved anyway). Run it again and record the same values at day 12, the end of this drawdown.
 
 ## Questions
 

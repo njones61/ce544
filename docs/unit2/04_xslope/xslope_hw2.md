@@ -23,7 +23,7 @@ The material properties are as follows:
 |  Clay  |   123   |    0     |        24         |
 |  Sand  |   127   |    0     |        32         |
 
-The coordinates of the piezometric line are as follows:
+Set **u** to `piezo` for all four materials. The coordinates of the piezometric line are as follows:
 
 | x (ft) | y (ft) |
 |:------:|:------:|
@@ -72,10 +72,10 @@ Save both models from Problem 1 and the final model from Problem 2 with **File �
 
 | Criteria                                                                              | Points |
 |---------------------------------------------------------------------------------------|:------:|
-| Profile line coordinates calculated correctly in spreadsheet                         |   3    |
+| Profile line coordinates calculated correctly                                        |   3    |
 | Problem domain extends 150 ft left and right of upstream/downstream toes             |   1    |
 | Coordinate system set up correctly (x=0 at upstream toe, given elevations for y)     |   1    |
-| All four materials defined with correct properties (c', φ', γ)                       |   3    |
+| All four materials defined with correct properties (c', φ', γ, u = piezo)            |   3    |
 | Piezometric line coordinates entered correctly                                        |   2    |
 | Reservoir load on the upstream face, from the piezometric line (automatic water loads) |   5    |
 | Upstream side analysis performed and minimum FOS identified                          |   2    |

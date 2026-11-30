@@ -8,9 +8,11 @@ This problem corresponds to the clay-blanket sheetpile case that we analyzed in 
 
 ![sheetpilefigure.png](images/sheetpilefigure.png)
 
-Specify the material properties, define the geometry using a profile line, and assign boundary conditions. As you set up the problem, you will need to define a local coordinate system. Set up your coordinate system as follows:
+Specify the material properties, define the geometry using profile lines, and assign boundary conditions. As you set up the problem, you will need to define a local coordinate system. Set up your coordinate system as follows:
 
 ![sheetpilepoints.png](images/sheetpilepoints.png)
+
+Enter the pile as a narrow slot in the profile line, as in the lecture: (29.9, 10), (30, 7), (30.1, 10).
 
 Solution: [xslope_clay_blanket.xlsx](https://xslope.org/en/latest/seep/files/xslope_clay_blanket.xlsx)
 
@@ -22,12 +24,12 @@ The following problem is for a construction project in a harbor that requires th
 
 The properties of the soil layers are as follows:
 
-| Soil Layer | K1  | K2  |
+| Soil Layer | k1 [ft/day] | k2 [ft/day] |
 |:----------:|:---:|:---:|
 |    Silt    | 0.5 | 0.5 |
 | Silty Clay | 0.1 | 0.1 |
 
-Since this is a fully saturated problem, the kr0 and h0 material parameters are ignored. The problem set up requires 
+Since this is a fully saturated problem, the kr0 and h0 material parameters are ignored. The setup requires 
 3 profile lines: 1 at the top of the silt layer on the left side, 1 at the top of the silt layer on the right, and 1 
 at the top of the silty clay layer that goes all the way from the left side to the right side of the problem. This 
 profile line includes a small gap at the location of each sheetpile penetration to create a no-flow boundary along 

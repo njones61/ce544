@@ -6,4 +6,4 @@ This lecture covers the methods that work on surfaces of any shape: simplified J
 
 **Slides:** [limiteq2.pptx](files/limiteq2.pptx)
 
-<!-- Video: add the embed here when it is recorded. -->
+<!-- Video: add the lecture's playlist embed here when it is recorded. -->

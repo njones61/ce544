@@ -8,7 +8,7 @@ Record your answers on this answer sheet, which has a section for each problem:
 
 ## Problem 1 - Double Sheetpile
 
-Redo the double sheetpile problem using XSLOPE:
+Redo the [double sheetpile problem](../04_flownets/flow_hw.md) using XSLOPE:
 
 ![sheetpile_dual.gif](images/sheetpile_dual.gif)
 

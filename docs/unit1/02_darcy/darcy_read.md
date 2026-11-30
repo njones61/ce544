@@ -1,12 +1,15 @@
 # Pre-Class - Darcy's Law
 
-This video introduces Darcy's Law, which is a fundamental equation in groundwater flow. Darcy's Law describes the flow of water through porous media, such as soil or rock. The video explains the components of Darcy's Law and how it is used to calculate groundwater flow rates.
+Darcy's law relates the flow rate through a soil to the head loss across it, and every seepage calculation in the course starts from it. There are two lectures for this period. The first covers Darcy's experiment, the hydraulic gradient, the discharge and seepage velocities, effective porosity, travel time, typical values of hydraulic conductivity, and when Darcy's law holds. The second, short lecture shows how to replace a stack of soil layers with one equivalent hydraulic conductivity, for flow along the layers and across them.
 
-This video was originally developed for CE 547 - Groundwater Modeling at Brigham Young University. But the 
-content is applicable to our 
-course as well.
+## Video
 
-Slides: [darcy.pptx](files/darcy.pptx), [layers.pptx](files/layers.pptx)
+**Slides:** [darcy.pptx](files/darcy.pptx), [layers.pptx](files/layers.pptx)
 
-<iframe width="900" height="700" src="https://www.youtube.com/embed/KY8Yl4xRhbE?si=x9o7L6FnzUpBzc8-" title="YouTube 
-video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+**Darcy's Law**
+
+<!-- Video: add the Darcy's law playlist embed here when it is recorded. -->
+
+**Darcy's Law in Layered Systems**
+
+<!-- Video: add the layered systems embed here when it is recorded. -->

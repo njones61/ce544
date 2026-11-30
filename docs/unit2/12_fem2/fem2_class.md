@@ -12,7 +12,7 @@ Open this file in XSLOPE Studio: [xslope_reinforced_slope.xlsx](files/xslope_rei
 
 1. In **LEM**, click **Run → Run LEM…** with Spencer and **Auto search**. What is F?
 
-2. Switch the mode strip to **FEM**. Click **Run → Build Mesh…**, untick **Auto-size from geometry**, set **Target element size** to 2, untick **Refine thin zones**, and click **Build**. Click **Run → Run FEM…** and **Run** (a few minutes). What is F? Compare it with step 1.
+2. Switch the mode strip to **FEM**. Click **Run → Build Mesh…**, check that **Auto-size from geometry** is unticked and **Target element size** is 2, untick **Refine thin zones**, and click **Build**. Click **Run → Run FEM…** and **Run** (a few minutes). What is F? Compare it with step 1.
 
 3. Click **1D Details…**, set **Field state** to **Last converged**, and select **Line 5**. What is the largest force in the layer, and how far from the face is it?
 
@@ -36,7 +36,7 @@ A 20 ft clay slope at 1:1 with a steel sheet pile wall at mid-slope, its tip fix
 
 Open this file in XSLOPE Studio: [xslope_pile_wall.xlsx](files/xslope_pile_wall.xlsx)
 
-1. Open **Piles** in the **Inputs** dock, press **Table view**, set **Mcap** to 60000, and click **OK**. Switch to **FEM**. Click **Run → Build Mesh…**, untick **Auto-size from geometry**, set **Target element size** to 2, and click **Build**. Run FEM. What is F, and where does the shear strain band go?
+1. Open **Piles** in the **Inputs** dock, press **Table view**, set **Mcap** to 60000, and click **OK**. Switch to **FEM**. Click **Run → Build Mesh…**, check that **Auto-size from geometry** is unticked and **Target element size** is 2, and click **Build**. Run FEM. What is F, and where does the shear strain band go?
 
 2. Click **1D Details…**, set **Field state** to **Last converged**, and select the wall. What is the largest bending moment, and where is it? Compare it with Mcap.
 

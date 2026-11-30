@@ -6,4 +6,4 @@ This lecture shows how to build, run, and review a limit equilibrium model in XS
 
 **Slides:** [xlem.pptx](files/xlem.pptx)
 
-<!-- Video: add the embed here when it is recorded. -->
+<!-- Video: add the lecture's playlist embed here when it is recorded. -->

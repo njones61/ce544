@@ -14,10 +14,10 @@ We can analyze each slice as follows:
 
 The weight of the slice ($W$) is the sum of the height of each material in the slice multiplied by
 the width of the slice and the unit weight of the material ($\gamma_i h_i \Delta x$).
-The length along the base of the slice is $\Delta l = \Delta x / cos \alpha$. The overall factor of safety for the slope is then
+The length along the base of the slice is $\Delta l = \Delta x / \cos \alpha$. The overall factor of safety for the slope is then
 calculated as:
 
->>$F = \dfrac{\sum{c\Delta l}}{\sum{W sin\alpha}}$
+>>$F = \dfrac{\sum{c\Delta l}}{\sum{W \sin\alpha}}$
 
 where:
 
@@ -26,7 +26,7 @@ $\Delta l$ = the length of the slice along the failure surface<br>
 $W$ = the weight of the slice<br>
 $\alpha$ = the angle of the failure surface with the horizontal
 
-Use the following spreadsheet to calculate the factor of safety for the slope. The slice widths ($\Delta x$), heights ($h_i$), slope angles ($\alpha$), unit weights ($\gamma$), and cohesions ($c$) are given in the spreadsheet. Fill in the remaining values and calculate the factor of safety.
+Use the following spreadsheet to calculate the factor of safety for the slope. The slice widths ($\Delta x$), heights ($h_i$), base angles ($\alpha$), unit weights ($\gamma$), and cohesions ($c$) are given in the spreadsheet. Fill in the remaining values and calculate the factor of safety.
 
 Excel starter file: [swedish.xlsx](files/swedish.xlsx)
 
@@ -44,7 +44,7 @@ Once again, we analyze each slice using the following parameters:
 
 The factor of safety for OMS, in its preferred form, is:
 
->>$F = \dfrac{\sum {\left[c'\Delta l + \left(W cos\alpha - u \Delta l cos^2\alpha\right)\tan\phi'\right]}}{\sum {W\sin\alpha}}$
+>>$F = \dfrac{\sum {\left[c'\Delta l + \left(W \cos\alpha - u \Delta l \cos^2\alpha\right)\tan\phi'\right]}}{\sum {W\sin\alpha}}$
 
 where:
 
@@ -52,7 +52,7 @@ where:
 $\phi'$ = the friction angle at the base of the slice<br>
 $\Delta l$ = the length of the base of the slice<br>
 $W$ = the weight of the slice<br>
-$\alpha$ = the angle of the slope at the base of the slice<br>
+$\alpha$ = the angle of the base of the slice<br>
 $u$ = the pore water pressure at the base of the slice
 
 The pore pressure at the base of the slice is:

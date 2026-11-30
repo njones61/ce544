@@ -93,7 +93,7 @@ Duncan and Wright (2005) also analyzed two flatter slopes for the trench:
 
 1. Compute $\beta_{LN}$ and $P_f$ for each case, as in the in-class exercise.
 
-2. Cutting the slopes at 0.875:1 instead of 1:1 saved about \$200,000. The trench volume grows almost in proportion to the slope's horizontal ratio, so 1:1 would have taken about 46,700 yd³ more than 0.875:1: about \$4.30 a cubic yard. At that price, what does each flatter slope add to the cost?
+2. Cutting the slopes at 0.875:1 instead of 1:1 saved about \$200,000. The trench volume grows almost linearly with the slope's horizontal ratio, about 373,000 yd³ per unit of the ratio, so 1:1 would have taken about 46,700 yd³ more than 0.875:1: about \$4.30 a cubic yard. At that price, what does each flatter slope add to the cost?
 
 3. A flatter slope is worth its added cost when the reduction in $P_f$ times the cost of a failure is larger (Duncan 2000). For each flatter slope, what cost of failure would make it break even? The failure that happened cost about as much as the \$200,000 saved, to dredge out the slide and add sand. Which slope would you have chosen, and why?
 

@@ -6,12 +6,12 @@ Consider the following cross section:
 
 Water flows from the left to the right through the silty soil (tan color). The dual sheetpiles penetrate halfway through the silt and are filled with a relatively impermeable material. The objective of this assignment is to find a solution to the seepage through the silt using the flow net method. We will then calculate the flow rate through the silt and calculate pore pressures at selected locations.
 
-Click here: [dual_sheetpile_flow_net.pptx](files/dual_sheetpile_flow_net.pptx) to download a powerpoint file containing 
+Click here: [dual_sheetpile_flow_net.pptx](files/dual_sheetpile_flow_net.pptx) to download a PowerPoint file containing 
 graphics and instructions. Follow the instructions included on the slides.
 
 ## Submission
 
-Show your flow net and your calculations on the powerpoint slides. You can add extra slides if you need to. Show as much of your work as you can. Upload your Powerpoint file to Canvas.
+Show your flow net and your calculations on the PowerPoint slides. You can add extra slides if you need to. Show as much of your work as you can. Upload your PowerPoint file to Canvas.
 
 !!! note "Do not put your name or NetID in the file"
     Canvas records who submitted each file, so your name is not needed

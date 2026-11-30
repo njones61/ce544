@@ -7,16 +7,18 @@ Assume you have a 2D domain with bedding planes declining at a sharp angle as sh
 Recall the following equations:
 
 $$
-k_{xx} = k_r cos_{\alpha}^2 + k_s sin_{\alpha}^2
+k_{xx} = k_r \cos^2\alpha + k_s \sin^2\alpha
 $$
 
 $$
-k_{yy} = k_r sin_{\alpha}^2 + k_s cos_{\alpha}^2
+k_{yy} = k_r \sin^2\alpha + k_s \cos^2\alpha
 $$
 
 $$
-k_{xy} = k_{yx} = \frac{1}{2}\left(k_r - k_s\right) sin(2\alpha)
+k_{xy} = k_{yx} = \frac{1}{2}\left(k_r - k_s\right) \sin(2\alpha)
 $$
+
+Here $r$ runs along the bedding (the larger conductivity, $k_r$) and $s$ across it, and $\alpha$ is measured counterclockwise from $x$ to $r$, so bedding that dips down to the right has a negative $\alpha$.
 
 Assume the following:
 

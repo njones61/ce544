@@ -31,7 +31,7 @@ Use these values for each layer:
 | Parameter | Value |
 |-----------|-------|
 | Type | Geosynthetic |
-| Tmax | 12 kN/m |
+| Tmax | 12 kN/m (allowable) |
 | Lp1 and Lp2 | 1.2 m |
 | Spacing | 1 (values per meter of slope) |
 | Cost | $1,000 per meter of layer |

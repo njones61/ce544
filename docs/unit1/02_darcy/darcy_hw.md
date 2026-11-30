@@ -33,7 +33,7 @@ Solve the following problems using Excel or Google Sheets. Show all of your work
    Nutrient and oxygen-laden water will be injected in the trench on the right. The water will flush from right 
    to left and be pumped out of the left trench. To ensure maximum biodegradation, it is best if the sand layer 
    stays saturated. Thus, the trench on the left will be pumped just enough to keep the sand layer saturated. The 
-   trench on the right will be kept as full as possible. For the sand layer, assume than n = **0.35** and k = 
+   trench on the right will be kept as full as possible. For the sand layer, assume that n = **0.35** and k = 
    **0.01** cm/s.
 
 >![trench.gif](images/trench.gif)

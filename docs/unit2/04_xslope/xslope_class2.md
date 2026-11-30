@@ -12,7 +12,7 @@ You can copy the coordinates of the profile lines and the piezometric line from 
 
 1) Build the model, with **Max depth** at 0. All three materials use `mc` with **u** = `piezo`. Enter the spreadsheet circle: Xo = 195, Yo = 150, Depth = 18.1.
 
-2) With **Analysis** set to **Single surface**, run OMS, Bishop, Janbu, and Spencer, and compare them with your spreadsheets. Your spreadsheets read their heights and angles from a drawing, and XSLOPE computes them from the geometry. XSLOPE's OMS uses the basic form, N′ = W cos α − uΔl, so expect it to come in lower than your spreadsheet, which used the preferred form. How close are the others?
+2) With **Analysis** set to **Single surface**, run OMS, Bishop, Janbu (Corrected), and Spencer, and compare them with your spreadsheets (Janbu with your corrected value). Your spreadsheets read their heights and angles from a drawing, and XSLOPE computes them from the geometry. XSLOPE's OMS uses the basic form, N′ = W cos α − uΔl, so expect it to come in lower than your spreadsheet, which used the preferred form. How close are the others?
 
 3) Now set **Analysis** to **Auto search**. What is the factor of safety, and where is the critical surface? Why does it go there? Compare the steepness of the lower face with the friction angle of soil 2, and look at where the water line meets the face.
 
@@ -28,7 +28,7 @@ Put the toe at (0, 0), and extend the section 60 ft to the left of the toe and 7
 
 1) Run a search from a starting circle at Xo = 22.5, Yo = 40, Depth = 0, and another from the same center with Depth = −17. Do they agree?
 
-2) Turn on **Grid search**, and run it once more. Grid search needs no starting circle.
+2) Turn on **Grid search**, and run it once more. Grid search doesn't depend on where your starting circles are.
 
 Solution: [xslope_eight_layers.xlsx](files/xslope_eight_layers.xlsx). F = 1.218 from Depth = 0, and 1.190 from Depth = −17 and from the grid search.
 
@@ -48,7 +48,7 @@ Put the toe at (0, 0). Extend the foundation 50 ft to the left of the toe, and b
 
 5) Turn on **Grid search**. Then also turn on **Ignore surficial (skin) failures** with a **Min slip depth** of 5 ft. Which of these answers is the one you would design for?
 
-Solution: [xslope_mult_min.xlsx](files/xslope_mult_min.xlsx). F = 1.299 from Depth = 0, the same as the infinite slope, and 1.377 from Depth = −20. One search from both circles reports 1.299. Grid search gives 1.324, and 1.377 with the 5 ft minimum.
+Solution: [xslope_mult_min.xlsx](files/xslope_mult_min.xlsx). F = 1.299 from Depth = 0, the same as the infinite slope, and 1.377 from Depth = −20. One search from both circles reports 1.299. (With LEM-10's circles in the lecture, the same search reports the deep circle: which one wins depends on the starting circles.) Grid search gives 1.324, and 1.377 with the 5 ft minimum: a grid of circles can't reach an infinitely thin sliver, so it stops above 1.299.
 
 ## Problem 4 - A Weak Seam
 

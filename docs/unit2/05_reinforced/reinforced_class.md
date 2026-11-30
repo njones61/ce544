@@ -27,13 +27,15 @@ Run it with **Analysis** set to **Single surface** and **Surface** set to non-ci
 - **Tend1**: the head plate, 86 kN. **Tend2**: 0, since the tip is free.
 - **Lp1** and **Lp2**: the length of bond that develops the bar's 118 kN. Work it out from the bond strength.
 
+These are the test's actual capacities, not design values, so they take no factor of safety: Active with the nominal values is right for a back-analysis of the failure.
+
 Run the plane again. How does the factor of safety compare with Sheahan and Ho's 0.887?
 
 4) Open the crossing table under the solution plot. What limits the force in each nail where the plane crosses it? Why doesn't the head plate's 86 kN matter? Compare the nail's length with your Lp.
 
 5) Set **Appl** to Passive on both nails and run the plane once more. How much does it change, and why so little?
 
-6) Set **Appl** back to Active. Run **Auto search** on the non-circular surface, and then a circular search with **Grid search** on. Which mechanism is critical?
+6) Set **Appl** back to Active. Run **Auto search** on the non-circular surface. Then add a starting circle in the **Circles** editor (for example Xo = 3, Yo = 9, Depth = −0.5), so **Run LEM** offers Circular, and run a circular search with **Grid search** on. Which mechanism is critical?
 
 7) Make both nails 8 m long, keeping their heads and their 20° angle, and repeat the plane and the two searches. What did the longer nails buy, and what still limits them?
 

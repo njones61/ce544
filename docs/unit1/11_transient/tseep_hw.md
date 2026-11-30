@@ -8,6 +8,8 @@ Answer sheet: [tseep_hw_answers.docx](files/tseep_hw_answers.docx)
 
 ![levee.png](../09_xslope_confined/images/levee.png){width="950"}
 
+The sketch shows the class exercise's values; use the ones on this page.
+
 The river is normally at the ground surface, elevation 10 m. In a flood it rises to 14 m in two days, stays there for four days, and falls back to 10 m over the next four days:
 
 ![levee_flood_hydrograph.png](images/levee_flood_hydrograph.png){width="800"}
@@ -34,8 +36,8 @@ Build the mesh with linear triangles (tri3), auto-size, 100 divisions.
 
 Every number in this analysis is one Studio prints: the total flow in the title of a steady solution, and the inflow and outflow in the title of each transient frame. The outflow is the seepage that reaches the land side of the levee. Enter each result, the plot, and each picture in the matching section of the answer sheet; save the pictures with the **Save…** button above the plot.
 
-1. **Steady flood.** Before the transient run, solve a steady model with the river held at the flood stage, 14 m: set the reservoir value to 14 for this run, then set it back to `river`. Record the total flow and save a PNG of the solution.
-2. **Transient flood.** Run the transient analysis. Step through the daily frames and, for each day from 0 to 20, record the river stage and the outflow from the frame title.
+1. **Steady flood.** Before the transient run, solve a steady model with the river held at the flood stage, 14 m: set the reservoir value to 14, and in **Run Seep** set **Run type** to **Steady** (once a schedule exists, it defaults to Transient). Record the total flow and save a PNG of the solution, then set the value back to `river`.
+2. **Transient flood.** Run the transient analysis. Step through the daily frames and, for each day from 0 to 20, record the outflow from the frame title and the river stage from the hydrograph.
 3. **Plot.** In Excel, plot the outflow and the river stage against time, with the steady flood-stage flow as a horizontal line.
 4. **Pictures.** Save PNGs of the transient frames at day 8 (the end of the flood peak) and day 12 (the river back at normal stage).
 

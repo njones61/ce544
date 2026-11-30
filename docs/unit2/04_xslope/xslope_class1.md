@@ -47,7 +47,7 @@ The embankment has cohesion, so a solution with no crack puts tension at the top
 
 >>$c_d = \dfrac{c}{F}, \quad \tan\phi_d = \dfrac{\tan\phi}{F}$
 
-The depth depends on the factor of safety, so guess F, compute the depth, run the search, and repeat until they agree.
+The depth depends on the factor of safety, but only a little, so compute it from the F of a run without a crack.
 
 1) Put the toe at (0, 0). Extend the foundation's profile line to x = −30 ft on the left, and both lines to x = 80 ft on the right. **Max depth** is −15.
 
@@ -55,9 +55,9 @@ The depth depends on the factor of safety, so guess F, compute the depth, run th
 
 3) Run the search. What do the warnings say? Look at the line of thrust and the base stresses at the crest.
 
-4) Use this spreadsheet to compute the crack depth, starting from the factor of safety you just found or from your own guess: [tension_crack_calculations.xlsx](files/tension_crack_calculations.xlsx)
+4) Use this spreadsheet to compute the crack depth, using the factor of safety you just found: [tension_crack_calculations.xlsx](files/tension_crack_calculations.xlsx)
 
-5) Enter the depth as **Tension crack depth** in **Global parameters** and run the search again. Put the new factor of safety in the spreadsheet, and repeat until the depth stops changing. What happened to the warnings?
+5) Enter the depth as **Tension crack depth** in **Global parameters** and run the search again. Put the new factor of safety in the spreadsheet once more: how much do the depth and F change? What happened to the warnings?
 
 6) The theoretical depth is an upper estimate. Try a crack of only 2 ft. Does the note about tension at the crest come back? How does the factor of safety compare?
 

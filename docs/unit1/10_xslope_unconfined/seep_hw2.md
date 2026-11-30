@@ -1,6 +1,6 @@
 # Homework - Finite Element Seepage Analysis, Unconfined Conditions, Part 2
 
-For this assignment, you will build a finite element seepage model of the **Lost Lake** dam in XSLOPE Studio. The geometry comes from a CAD drawing: download [lost_lake.dxf](files/lost_lake.dxf), import it with **File → Import DXF…**, switch to **Seepage** mode, and save the model with **File → Save As**.
+For this assignment, you will build a finite element seepage model of the **Lost Lake** dam in XSLOPE Studio. The geometry comes from a CAD drawing: download [lost_lake.dxf](files/lost_lake.dxf), import it with **File → Import DXF…** (Part 1 of [Tutorial W-2](https://xslope.org/en/latest/tutorials/w02_import/){:target="_blank"} walks through it), switch to **Seepage** mode, and save the model with **File → Save As**.
 
 The Lost Lake Dam includes a grout curtain, core, 
 shell, riprap, filter, and a drain as shown below.
@@ -11,7 +11,7 @@ The water is impounded on the left side of the cross section at **H = 225 ft**. 
 
 The material properties are as follows:
 
-| Material        | kx [ft/yr] | Ky [ft/yr] | 
+| Material        | k1 [ft/yr] | k2 [ft/yr] | 
 |-----------------|------------|-----------|
 | Core            | 0.1        | 0.1       |
 | Glacial Till    | 4000       | 2000      |
@@ -65,7 +65,7 @@ Create a PNG of the solution with 25 head contours and use base material = bedro
 | Criteria                                                             | Points |
 |----------------------------------------------------------------------|:------:|
 | DXF imported, with all 12 zones on the correct materials             |   8    |
-| All 8 materials defined with correct hydraulic conductivity values (kx, ky) |   6    |
+| All 8 materials defined with correct hydraulic conductivity values (k1, k2) |   6    |
 | Material parameters (α, kr0, h0) set correctly for all materials     |   4    |
 | Boundary conditions appropriately selected (H=225 ft left, exit face right) |   6    |
 | Mesh fine enough to capture the thin zones                           |   2    |

@@ -8,7 +8,7 @@ The problem corresponds to the following cross section:
 
 ![earthdamfigure.png](images/earthdamfigure.png){width="960"}
 
-Specify the material properties, define the geometry using a profile line, and assign boundary conditions. We will define a local coordinate system with the origin (x=0, y=0) at the toe of the dam on the left side of the figure. This results in the following set of points:
+Specify the material properties, define the geometry using profile lines, and assign boundary conditions. We will define a local coordinate system with the origin (x=0, y=0) at the toe of the dam on the left side of the figure. This results in the following set of points:
 
 ![earthdampts.png](images/earthdampts.png)
 
@@ -20,9 +20,9 @@ For this problem we will revisit the levee from the flow net exercise, this time
 
 ![levee.png](../09_xslope_confined/images/levee.png){width="950"}
 
-Assume that the following values for hydraulic conductivity:
+Use the following material properties:
 
-|  Soil Layer   | K1 [m/day] | K2 [m/day] | $\alpha$   | kr0    | h0 |
+|  Soil Layer   | k1 [m/day] | k2 [m/day] | $\alpha$   | kr0    | h0 |
 |:-------------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 |     Levee     |    0.5     |    0.2     |    0       |   0.001 | -1 |
 | Grout Curtain |    0.2     |    0.2     |    0       |   0.001 | -1 |

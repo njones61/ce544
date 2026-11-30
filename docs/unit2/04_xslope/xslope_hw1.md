@@ -8,7 +8,7 @@ Record your answers on this answer sheet, which has a section for each problem:
 
 (a) Submerged slope.
 
-Use a total unit weight, and let XSLOPE derive the water load: enter the pool as a piezometric line across the section at elevation 40, 10 ft above the top of the slope, and leave **Water loads** on `auto`.
+Use a total unit weight, and let XSLOPE derive the water load: enter the pool as a piezometric line across the section at elevation 40, 10 ft above the top of the slope (put the toe at (0, 0)), and leave **Water loads** on `auto`.
 
 ![submerged.png](images/submerged.png){width="950"}
 

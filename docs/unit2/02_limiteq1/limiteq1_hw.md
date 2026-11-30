@@ -18,13 +18,13 @@ measured in unconsolidated undrained triaxial compression tests.
 
 Recall that for a submerged slope under undrained conditions the infinite slope factor of safety can be found using the following equation:
 
->>$FS = \dfrac{c}{\gamma'z} \dfrac{2}{sin(2\beta)}$
+>>$FS = \dfrac{s_u}{\gamma'z} \dfrac{2}{\sin(2\beta)}$
 
 where:
 
->>$c$ = undrained cohesion of the soil<br>
+>>$s_u$ = undrained shear strength of the soil<br>
 $\gamma'$ = effective unit weight of the soil<br>
-$z$ = depth of the slope<br>
+$z$ = vertical depth to the slip surface<br>
 $\beta$ = angle of the slope with the horizontal
 
 The unit weight of the soil can be calculated from the specific gravity of the soil and the moisture content of the soil as follows:
@@ -57,7 +57,7 @@ Excel starter file: [infslope.xlsx](files/infslope.xlsx)
 
 2) Use the table in part 2 to calculate the FS at each depth. Be sure to use the correct FS equation.
 
-3) At each depth, use the undrained strength at that depth, but the average unit wt above that depth.
+3) At each depth, use the undrained strength at that depth, but the average effective unit weight ($\gamma'$) above that depth.
 
 ## Submission
 
@@ -76,8 +76,8 @@ Submit the completed Excel file to Canvas.
 | Criteria | Points |
 |----------|:------:|
 | Average slope angle calculation | 5 |
-| Unit weight calculations at each depth | 5 |
-| Effective unit weight calculations | 5 |
+| Effective unit weight at each depth | 5 |
+| Average effective unit weight above each depth | 5 |
 | Factor of safety calculations at each depth | 10 |
 | Identification of critical depth and FS | 3 |
 | Documentation and work shown clearly | 2 |

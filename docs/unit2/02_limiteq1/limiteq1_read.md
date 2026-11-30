@@ -12,4 +12,4 @@ Limit equilibrium compares the shear strength along a chosen slip surface with t
 
 **Slides:** [limiteq1.pptx](files/limiteq1.pptx)
 
-<!-- Video: add the embed here when it is recorded. -->
+<!-- Video: add the lecture's playlist embed here when it is recorded. -->

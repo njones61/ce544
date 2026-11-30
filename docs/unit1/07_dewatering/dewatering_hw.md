@@ -5,7 +5,7 @@ dewatering system for the Provo City Center Temple excavation site using the Dew
 
 ## Exercise 1 - Dewatering Trench Design
 
-The Los Pollos Hermanos Corporation is planning to build a new manufacturing facility near the Rio Grande River in the outskirts of Albuquerque, New Mexico. The facility will include a hermetically-sealed underground unit with state-of-the-art ventillation and chemical-processing equipment. In order to dewater the site during construction and to ensure that it stays dry while in operation, the company decides to build a french drain between the river and excavation as follows:
+The Los Pollos Hermanos Corporation is planning to build a new manufacturing facility near the Rio Grande River in the outskirts of Albuquerque, New Mexico. The facility will include a hermetically sealed underground unit with state-of-the-art ventilation and chemical-processing equipment. In order to dewater the site during construction and to ensure that it stays dry while in operation, the company decides to build a french drain between the river and excavation as follows:
 
 ![trench.svg](images/trench.svg)
 
@@ -23,12 +23,12 @@ only the outer brick facade intact.
 ![tabernacle_fire.jpg](images/tabernacle_fire.jpg)
 
 The Church of Jesus Christ of Latter-day Saints announced during the October 2011 general conference that the structure 
-woud be rebuilt as the 
+would be rebuilt as the 
 Provo City Center Temple. This is an architect's rendering of the planned temple:
 
 ![temple.jpg](images/temple.jpg)
 
-The engineers in charge of the reconstruction faced a difficult task. As a temple, the structure would need to have a basement to house a baptismal font. Furthermore, there was a need to ensure that the reconstructed building is supported by an adequate, modern foundation. This would have to be done without damaging the fragile brick facade. To this they designed an elaborate system of piles:
+The engineers in charge of the reconstruction faced a difficult task. As a temple, the structure would need to have a basement to house a baptismal font. Furthermore, there was a need to ensure that the reconstructed building is supported by an adequate, modern foundation. This would have to be done without damaging the fragile brick facade. To do this, they designed an elaborate system of piles:
 
 ![excavation.jpg](images/excavation.jpg)
 
@@ -87,7 +87,7 @@ Plot the design against **Number of wells**, from 4 to 40, for the 10-day deadli
 
 Go back to 26 wells and click **Optimize the layout** in step 3. The app tries the ways of splitting the wells between the long and short sides, and the spacing along each, and keeps the layout that needs the least pumping.
 
-1. How much less does the optimized layout start at than the even ring? Where did the wells go, and why does that help?
+1. How much less does the optimized layout start at than the even ring? Report its holding rate and the water pumped by day 20. Where did the wells go, and why does that help?
 2. Optimize the layout for the fewest wells from part (d). Does it help there? Why might it help more for one well count than another?
 
 **(f) What If the Soil Is Different?**
@@ -112,7 +112,7 @@ Write a one-page recommendation to the contractor: the number of wells and their
 
 ## Submission
 
-Make a zip archive of your spreadsheet for part 1 and your Word document for part 2. Submit the zip archive to Canvas.
+Make a zip archive of your spreadsheet for Exercise 1 and your Word document for Exercise 2. Submit the zip archive to Canvas.
 
 !!! note "Do not put your name or NetID in the file"
     Canvas records who submitted each file, so your name is not needed

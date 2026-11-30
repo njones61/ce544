@@ -33,7 +33,7 @@ Then apply Janbu's correction factor:
 
 >>$f_o = 1 + b_1\left[\dfrac{d}{L} - 1.4\left(\dfrac{d}{L}\right)^2\right], \qquad F_{corr} = f_o F$
 
-where $L$ is the length of the line joining the two ends of the slip surface, $d$ is the greatest depth of the slip surface below that line, and $b_1$ is 0.67 for $c$ only ($\phi = 0$), 0.50 for $c$ and $\phi$, and 0.31 for $\phi$ only ($c = 0$). $d$ and $L$ are given in the spreadsheet.
+where $L$ is the length of the line joining the two ends of the slip surface, $d$ is the greatest depth of the slip surface below that line, measured perpendicular to it, and $b_1$ is 0.67 for $c$ only ($\phi = 0$), 0.50 for $c$ and $\phi$, and 0.31 for $\phi$ only ($c = 0$). $d$ and $L$ are given in the spreadsheet.
 
 Excel starter file: [janbu.xlsx](files/janbu.xlsx)
 

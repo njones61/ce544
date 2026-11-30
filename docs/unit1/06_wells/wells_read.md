@@ -1,13 +1,9 @@
 # Pre-Class - Well Equations
 
-These videos introduce the equations used to calculate the flow rate to a well and to compute the drawdown at the well and the head (h) as a function of distance (r) from the well. The video also explains how to use these equations to calculate the hydraulic conductivity and/or transmissivity of an aquifer. They cover both confined and unconfined aquifers, and transient flow: how the drawdown grows with time after pumping starts, and how a pumping test over time gives the transmissivity and storativity.
+This lecture covers flow to a pumping well. It derives the Thiem equation for a confined aquifer and covers estimating the radius of influence, observation wells, and several wells at once. Then it does the same for an unconfined aquifer, where H² − h² adds instead of the drawdown. The last part lets time into the problem: storage, the Theis equation, the Cooper–Jacob approximation, and pumping tests over time.
 
-Slides: [wells.pptx](files/wells.pptx)
+## Video
 
-**Part 1 - Confined Aquifers**
+**Slides:** [wells.pptx](files/wells.pptx)
 
-<iframe width="900" height="700" src="https://www.youtube.com/embed/qM1YJIM7hrA?si=VyQ2tnbTJUEdc07w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-**Part 2 - Unconfined Aquifers**
-
-<iframe width="900" height="700" src="https://www.youtube.com/embed/E6tkTiYV74w?si=4Hv1GU7Why4Z225k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<!-- Video: add the lecture's playlist embed here when it is recorded. -->

@@ -1,9 +1,9 @@
 # Pre-Class - Construction Dewatering
 
-This video provides an overview of how construction dewatering is used to lower the water table in an excavation site. The video explains the different methods used to dewater a site, including wellpoints, deep wells, and trenches. The video also describes how ew can use well equations to design a dewatering system and calculate the flow rate through the system.
+Construction dewatering lowers the water table so an excavation can be built in the dry. This lecture covers the common systems (wellpoints, deep wells, drains and trenches, and cutoff walls) and how to choose among them, the analytical solutions used to design trenches and wells, and how to design a ring of wells around an excavation with the Dewater app you'll use in class.
 
-Slides: [dewatering.pptx](files/dewatering.pptx)
+## Video
 
-<iframe width="900" height="700" src="https://www.youtube.com/embed/dt1pLytZIQg?si=GX5yFbL8eqHRmNnK" title="YouTube 
-video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+**Slides:** [dewatering.pptx](files/dewatering.pptx)
 
+<!-- Video: add the lecture's playlist embed here when it is recorded. -->

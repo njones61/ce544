@@ -63,7 +63,7 @@ It is the solution model from Problem 2 of the seepage/slope stability exercise,
 
 Set 2 describes the dam long after the drawdown, once it has finished draining and the water inside has settled to the lowered pool. In this part the pool falls at 1 ft/day, and stage 2 reads the pore pressures on the day it reaches El. 250.
 
-1. Save the model under a new name. Open **Seep BC**, and on the **Set 2 (rapid drawdown)** tab remove both heads and the exit face's points. The schedule below gives the lowered pool, so Set 2 isn't needed.
+1. Save a PNG of **Seep · Solution 2** with **Save…**: clearing Set 2 removes that tab, and step 4 compares with it. Then save the model under a new name. Open **Seep BC**, and on the **Set 2 (rapid drawdown)** tab remove both heads and the exit face's points. The schedule below gives the lowered pool, so Set 2 isn't needed.
 
 2. In **Seepage** mode, click **Transient** in the Inputs dock. Rename the first series `pool`, and enter the schedule: full pool for 5 days, then 52 ft of drawdown over 52 days.
 
@@ -77,7 +77,7 @@ Set 2 describes the dam long after the drawdown, once it has finished draining a
 
 3. Open **Seep BC**, select Head 1 on Set 1, set its **Type** to `reservoir`, and type `pool` in place of its head value. The reservoir boundary now follows the schedule.
 
-4. Click **Run → Run Seep…**, set **Run type** to **Transient (time-dependent)**, and click **Run**. On the **Seep · Transient** tab, step to t = 57 and compare the frame with the steady **Seep · Solution 2** from part a. Where is the water still higher than in Solution 2?
+4. Click **Run → Run Seep…**, set **Run type** to **Transient (time-dependent)**, and click **Run**. On the **Seep · Transient** tab, step to t = 57 and compare the frame with your PNG of the steady Solution 2 from part a. Where is the water still higher than in Solution 2?
 
 5. Switch to **LEM** mode and run **Run → Run LEM…** again, with the same settings as part a. The dialog now shows the two stage times. Which stage governs? How does the factor of safety compare with part a's two results, the full pool and the two steady solutions, and why is it lower than the two steady solutions give?
 
@@ -93,7 +93,7 @@ With **Rapid drawdown** ticked, the search finds F = 1.228:
 | 2, drawn down, undrained | 1.234 |
 | 3, drawn down, drained | **1.228** |
 
-The critical circle starts on the upstream face just above the toe (x = 3), runs along the bottom of the clay (el. 197), and comes out on the downstream face just past the crest (x = 331). Stage 3 governs, but only just. On two core slices near the crest the drained strength came out lower than the undrained strength and replaced it. Of the circle's 39 slices, 26 have their bases in the clay, 9 in the core, and 4 in the shell.
+The critical circle starts on the upstream face just above the toe (x = 3), runs along the bottom of the clay (el. 197), and comes out on the downstream face just past the crest (x = 331). Stage 3 governs, but only just. On two core slices near the crest the drained strength came out lower than the undrained strength and replaced it. Of the circle's 41 slices, 26 have their bases in the clay, 11 in the core, and 4 in the shell.
 
 With **Rapid drawdown** unticked, the dam at full pool has F = 1.904, on a shallower circle from x = −8 to x = 284. Stage 1's 2.281 is higher because it is computed on the drawdown's critical circle, not this one. The drawdown takes the factor of safety from 1.90 to 1.23. It removes the water that pressed on the upstream face, while the core and the clay keep the strength the full pool gave them.
 

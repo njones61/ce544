@@ -8,20 +8,20 @@ Consider the following profile representing the classic Dupuit problem with a re
 
 The flow through the section is given by:
 
->>$Q = K \dfrac{\left(H_o^2 - H_D^2\right)}{2D}$
+>>$q = k \dfrac{\left(H_o^2 - H_D^2\right)}{2D}$
 
 And the head (h) as a function of x is given by:
 
 >$h = \sqrt{\dfrac{\left(H_D^2 - H_o^2\right)}{D} x + H_o^2}$
 
 
-Assume following parameters:
+Assume the following parameters:
 
 <div style="width: 30%;" markdown="1">
 
 | Parameter | Value | Units |
 |-----------|-------|-------|
-| K         | 0.001 | cm/s  |
+| k         | 0.001 | cm/s  |
 | D         | 100   | m     |
 | \(H_o\)   | 5     | m     |
 | \(H_D\)   | 1     | m     |
@@ -30,7 +30,7 @@ Assume following parameters:
 
 
 
-Calculate the flow rate (Q) and generated a plot of the head (h) as a function of x for the parameter values given above.
+Calculate the flow rate per meter of width (q) and generate a plot of the head (h) as a function of x for the parameter values given above.
 
 ### Excel Solution
 

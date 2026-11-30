@@ -54,7 +54,7 @@ Leave **Water loads** on `auto`, so that XSLOPE makes the reservoir's load on th
 
 Click **Run → Run LEM…** with Spencer and **Auto search**. What is the factor of safety, and which face does the critical circle cut?
 
-Switch the mode strip to **FEM**. Click **Run → Build Mesh…**, set **Target element size** to 2, and build. Click **Run → Run FEM…** and **Run**. What is the factor of safety? Compare both with Griffiths and Lane's 1.9 by strength reduction and 1.90 by limit equilibrium. Save a PNG of the shear strain at failure.
+Switch the mode strip to **FEM**. Click **Run → Build Mesh…**, untick **Auto-size from geometry**, set **Target element size** to 2, and build. Click **Run → Run FEM…** and **Run**. What is the factor of safety? Compare both with Griffiths and Lane's 1.9 by strength reduction and 1.90 by limit equilibrium. Save a PNG of the shear strain at failure.
 
 Enter your answers in part (b) of the answer sheet.
 
@@ -105,7 +105,7 @@ Enter your answer in part (b) of the answer sheet.
 
 **(c) Strength reduction at three mesh sizes**
 
-Switch to **FEM**. Build a mesh at a target element size of 2 m and run FEM; note the number of elements and the factor of safety. Repeat at 1 m and at 0.7 m. The 0.7 m run takes a few minutes.
+Switch to **FEM**. Build a mesh at a target element size of 2 m (untick **Auto-size from geometry** first) and run FEM; note the number of elements and the factor of safety. Repeat at 1 m and at 0.7 m. The 0.7 m run takes a few minutes.
 
 What did refining the mesh change, and why? Which size would you use? Save a PNG of the shear strain at failure on your finest mesh, beside Spencer's critical circle. How do your numbers compare with Spencer's and with Torggler's 1.111?
 

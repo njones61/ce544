@@ -30,7 +30,7 @@ Water flows horizontally through three soil layers in series, each 1 m² in cros
 
 ## Part 3 - One Linear Triangle
 
-A linear triangle has its nodes at $i$ = (0, 0), $j$ = (4, 0), and $k$ = (0, 2), in meters. The soil is isotropic, $k$ = 2 m/day, and the element is 1 m thick.
+A linear triangle has its nodes at $i$ = (0, 0), $j$ = (4, 0), and $k$ = (0, 2), in meters. The soil is isotropic, with a hydraulic conductivity of 2 m/day ($[K] = 2[I]$), and the element is 1 m thick.
 
 1. Compute the area $\Delta$ and the $[B]$ matrix:
 

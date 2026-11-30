@@ -1,32 +1,39 @@
 # Exercise - Darcy's Law
 
-# Part 1 - Clay Liner
+## Part 1 - Clay Liner
 
 A 3-ft thick compacted clay liner is to be constructed at the bottom of a municipal waste landfill as shown below. The objective of the liner is to prevent leachate from escaping the landfill and contaminating the nearby groundwater. Even though the landfill has a leachate collection and drainage system, we will assume that leachate may pond to a max height of 1 ft.
 
 ![clay_liner.png](images/clay_liner.png){width="520"}
 
-You have been asked to perform an analysis of the potential seepage of the leachate. The landfill covers an area that is roughly 10 acres in size.  Assuming that the vertical hydraulic conductivity of the landfill = 1e-7 cm/s, answer the following:
+You have been asked to perform an analysis of the potential seepage of the leachate. The landfill covers an area that is roughly 10 acres in size. Assuming that the vertical hydraulic conductivity of the liner is 1e-7 cm/s, answer the following:
 
-a) how much leachate would potentially escape the landfill each day?<br>
-b) Assuming ne = 0.2, what is the travel time [yrs] for the leachate to move through the liner?
+a) How much leachate would potentially escape the landfill each day?<br>
+b) Assuming n<sub>e</sub> = 0.2, what is the travel time [yrs] for the leachate to move through the liner?
 
 Excel starter file: [clayliner.xlsx](files/clayliner.xlsx)<br>
 Excel solution: [clayliner_key.xlsx](files/clayliner_key.xlsx) 
 
-# Part 2 - Flow Through a Slurry Wall
+## Part 2 - Cutoff Wall
 
-A slurry wall is a type of wall used to prevent groundwater from entering or leaving a site. The wall is constructed by digging a trench and filling it with a slurry of bentonite and water. The bentonite forms a barrier that is impermeable to water. The trench is then filled with concrete to provide structural support. 
+A confined sand, 25 ft thick, lies between a clay layer and the bedrock. A river on the left and a drain on the right both cut through the clay into the sand, 600 ft apart, and they hold the head in the sand at 32 ft and 26 ft above the bedrock. To cut the seepage, a soil-bentonite cutoff wall 3 ft wide is built through the sand halfway between them and keyed into the bedrock. A wall like this is built by digging a trench under bentonite slurry, which holds the trench open, and backfilling it with a mix of soil and bentonite; the finished wall has a very low hydraulic conductivity.
 
-A 3-ft wide by 20-ft deep slurry trench cutoff wall has been constructed as a flow barrier. After the wall was installed and the flow was allowed to equilibrate, the water table elevation on the left was measured at 2 ft below the ground surface. On the right, it was measured at a depth of 16 ft. The hydraulic conductivity of the wall is estimated to be 1e-6 cm/sec. Assume simple one-dimensional flow from left to right through the 18-ft high section of the wall in contact with the water.
+![cutoff_wall.png](images/cutoff_wall.png){width="890"}
 
-![slurry.png](images/slurry.png)
+| Material | k (cm/s) | n<sub>e</sub> |
+|----------|---------:|------:|
+| Sand | 1e-2 | |
+| Cutoff wall | 1e-7 | 0.30 |
 
-a) Calculate the amount of water flowing through a 1 ft thick section of the wall (ft^3/day).<br>
-b) Calculate the travel time for water flowing through the wall. Assume ne = 0.3.
+Treat the flow in the sand as horizontal and one-dimensional, and assume the river and drain heads don't change when the wall is built.
 
-Excel starter file: [slurrywall.xlsx](files/slurrywall.xlsx)<br>
-Excel solution: [slurrywall_KEY.xlsx](files/slurrywall_KEY.xlsx)
+a) Before the wall is built, what is the flow through a 1 ft wide slice of the sand [ft³/day]?
 
-!!! Note
-    This is not the correct way to analyze flow through a rectangular section like this. We will learn a more accurate method (Dupuit Equation) later in the semester. However, this is a simple solution that is conservative (flow estimate is high).
+b) With the wall, the sand and the wall are in series along the flow path, like layers with the flow perpendicular to them. Find the equivalent hydraulic conductivity of the 600 ft path and the flow through a 1 ft wide slice. By what percent does the wall cut the flow?
+
+c) What are the heads just upstream and just downstream of the wall? Where is the head lost?
+
+d) How long does it take water to cross the wall [years]?
+
+Excel starter file: [cutoff_wall.xlsx](files/cutoff_wall.xlsx)<br>
+Excel solution: [cutoff_wall_KEY.xlsx](files/cutoff_wall_KEY.xlsx)

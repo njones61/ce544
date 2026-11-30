@@ -25,13 +25,13 @@ The side forces are internal to the sliding mass, so for the whole mass the $Q$'
 
 >>$R_2 = \sum{Q\left(x_b\sin\theta - y_b\cos\theta\right)} = 0$
 
-where $x_b$ and $y_b$ are the coordinates of the center of each slice base. They are given in the spreadsheet, measured from the toe end of the slip surface with $x$ positive toward the crest, so the equations read as in the lecture, which is written for a slope that faces left.
+where $x_b$ and $y_b$ are the coordinates of the center of each slice base. On a plain slice $Q$ passes through that point, so the lecture's $y_Q$ is $y_b$. They are given in the spreadsheet, measured from the toe end of the slip surface with $x$ positive toward the crest, so the equations read as in the lecture, which is written for a slope that faces left.
 
 ## Solving with Solver
 
 Two equations and two unknowns, $F$ and $\theta$, call for Excel's Solver (Data > Solver; enable it first under File > Options > Add-ins if it isn't there):
 
-1. Fill in $c'$ and $\phi'$ for each slice from the layer at its base, then $W$, $u$, $Q$, and $Q\left(x_b\sin\theta - y_b\cos\theta\right)$, using the trial $F$ and $\theta$ in the spreadsheet.
+1. Fill in $c'$ and $\phi'$ for each slice from the layer at its base, then $W$, $u$, $Q$, and $Q\left(x_b\sin\theta - y_b\cos\theta\right)$, using the trial $F$ and $\theta$ in the spreadsheet, then the two sums, $R_1 = \sum Q$ and $R_2$, in the cells at the bottom.
 2. In Solver, set the objective to the cell for $R_1$, with a value of 0.
 3. Change the cells for $F$ and $\theta$.
 4. Add the constraint $R_2 = 0$, choose the GRG Nonlinear method, and solve. A starting point of $F = 1.5$ and $\theta = 0$ works.

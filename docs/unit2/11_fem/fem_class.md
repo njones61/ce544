@@ -10,7 +10,7 @@ Griffiths and Lane's Example 4: an undrained clay slope 50 ft high at 2:1, on a 
 
 Open this file in XSLOPE Studio: [xslope_gl_example4.xlsx](files/xslope_gl_example4.xlsx)
 
-1. Switch the mode strip to **FEM**. Click **Run → Build Mesh…**, set **Target element size** to 6, and click **Build**. Click **Run → Run FEM…** and **Run**. What is F? Where does the shear band go?
+1. Switch the mode strip to **FEM**. Click **Run → Build Mesh…**, untick **Auto-size from geometry**, set **Target element size** to 6, and click **Build**. Click **Run → Run FEM…** and **Run**. What is F? Where does the shear band go?
 
 2. Switch to **LEM** and click **Run → Run LEM…** with Spencer and **Auto search**. What is F, and where is the circle?
 
@@ -66,7 +66,7 @@ Solution:
 
 ## Problem 3 - Linear Elements
 
-1. Open Problem 1's file again, as downloaded (the foundation at 1,562.5 psf), and switch to **FEM**. Click **Run → Build Mesh…**, set **Element type** to **Linear triangles (tri3)** and **Target element size** to 6, and build. Run FEM. What is F? Compare it with step 1 of Problem 1.
+1. Open Problem 1's file again, as downloaded (the foundation at 1,562.5 psf), and switch to **FEM**. Click **Run → Build Mesh…**, set **Element type** to **Linear triangles (tri3)**, untick **Auto-size from geometry**, set **Target element size** to 6, and build. Run FEM. What is F? Compare it with step 1 of Problem 1.
 
 Solution:
 
