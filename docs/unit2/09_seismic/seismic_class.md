@@ -1,144 +1,97 @@
-# Exercise - Seismic Slope Stability Analysis
+# Exercise - Seismic Slope Stability
 
-In this exercise we will calculate the factor of safety for slopes under seismic loading conditions. For the first problem, we will do an infinite slope analysis by hand. For the second problem, we will use XSLOPE with the seismic coefficient to analyze slopes from earlier exercises.
+In this exercise you will run a pseudostatic analysis in one stage and in two, find the slope's yield coefficient and its Newmark displacement in an earthquake at BYU, and check the earth dam from the rapid drawdown exercise after its foundation sand liquefies. Tutorials [LEM-14](https://xslope.org/en/latest/tutorials/lem14_pseudostatic/){:target="_blank"} and [LEM-15](https://xslope.org/en/latest/tutorials/lem15_yield_newmark/){:target="_blank"} show each dialog step by step.
 
-## Problem 1 - Infinite Slope Problem
+## Problem 1 - One Slope, Two Procedures
 
-A new subdivision is planned for bench to the east of Santaquin, Utah adjacent to Dry Mountain in Southern Utah
-County, Utah. There is a slope at the base of the mountain that shows evidence of slippage during past seismic
-events. Boring logs indicate that there is a layer of rock parallel to the slope at a depth of approximatley 25 ft. UU triaxial tests were conducted from samples taken from the site in a sandy clay layer near the bedrock. For
-infinite slopes, the factor of safety is given by:
+This is the slope of Duncan, Wright, and Brandon's (2014) Fig. 10.7 and Table 10.4, 2.5:1 and 30 ft high, dry, at k<sub>h</sub> = 0.15, with their soil 3 (Table 10.3):
 
-![infslope_fig.png](images/infslope_fig.png)
+![dwb_slope.png](images/dwb_slope.png){width="880"}
 
->>$FS = \dfrac{S_u}{\gamma z cos\beta sin\beta + k\gamma z cos^2\beta}$
+Open this file in XSLOPE Studio. It has the section and a starting circle, and no strengths yet:
 
-where:
+[xslope_dwb_slope.xlsx](files/xslope_dwb_slope.xlsx)
 
->>$S_u$ = undrained shear strength of the soil (psf)<br>
-$\gamma$ = unit weight of the soil (pcf)<br>
-$z$ = depth to the failure plane (ft)<br>
-$\beta$ = slope angle (degrees)
+1. In **Global parameters**, set **Horizontal seismic coefficient k_h** to 0.15.
 
-Assume the following values for the slope:
+2. One stage: in **Materials**, enter the R envelope as **c** = 300 and **φ** = 15.5, with **d** and **psi** at 0. Click **Run → Run LEM…** (Spencer, **Auto search**, 40 slices, the boxes under **Seismic** clear). What is F? Table 10.4 gives 1.07. Save the model.
 
-|         Parameter         | Value | Units |
-|:-------------------------:|:-----:|-------|
-|          $\beta$          |  21   | degrees |
-|            $z$            |  25   | ft |
-|         $\gamma$          |  120  | pcf |
-|           $S_u$           | 2000  | psf |
+3. Two stages: save the model under a new name, and enter c = 0, φ = 34, d = 327, and psi = 16.8. Run LEM with **Two-stage seismic** ticked and **Stage 2 strength** set to `Kc = 1 envelope`. What is F? Table 10.4 gives 1.19. What fraction of the two-stage F is the one-stage F?
 
-Consider the following three cases:
+4. The screen: k<sub>h</sub> = 0.15 is Hynes-Griffin and Franklin's (1984) coefficient for a peak acceleration on rock of 0.30 g. Their method also reduces the strength to 80 percent and asks for F ≥ 1.0. Set **Strength factor** to 0.8 and run. Does the slope pass?
 
-| Case                       | Peak Acceleration (g)  | Acceleration Multiplier |
-|:---------------------------|:----------------------:|:-----------------------:|
-| 10% Exceedance in 50 years | [find using USGS tool] |           0.5           |
-| 2% Exceedance in 50 years  | [find using USGS tool] |           0.5           |
-| Threshold Case             |        [solve]         |           0.5           |
+5. Run the screen again with **Stage 2 strength** set to `Interpolated (as in rapid drawdown)`. Does it pass now? Why does the interpolation give this soil more strength? Which verdict would you report?
 
-Do the following:
+6. Open your one-stage model again. Set **Vertical seismic coefficient k_v (+ down)** to 0.075, half of k<sub>h</sub>, and run; then −0.075, and run. Which direction governs, and why? Set k<sub>v</sub> back to 0 and save.
 
-a. Enter an appropriate strength reduction factor and adjust the undrained strength.
+Solutions: [xslope_dwb_slope_ONE_STAGE_solution.xlsx](files/xslope_dwb_slope_ONE_STAGE_solution.xlsx) and [xslope_dwb_slope_TWO_STAGE_solution.xlsx](files/xslope_dwb_slope_TWO_STAGE_solution.xlsx)
 
-b.  Enter a set of formulas to compute the factor of safety against slope failure under seismic conditions. For the first two cases, find the peak accelerations from the [USGS website](https://earthquake.usgs.gov/hazards/interactive/){:target="blank"}.
+**2.** F = 1.068, against Table 10.4's 1.07, on a circle from the toe to x = 92 that dips 3 ft below the toe.
 
-c.  For the third case in the table, find the peak acceleration that results in a factor of safety = 1.0.
+**3.** Stage 1 (static) gives 2.287 and stage 2 F = 1.192, against Table 10.4's 1.19. The one-stage F is 0.896 of the two-stage F, inside the 81 to 90 percent of the lecture's table. The R envelope lies below the K<sub>c</sub> = 1 envelope, so the one-stage procedure is the conservative one.
 
-Use following Excel spreadsheet for your calculations:
+**4.** F = 0.953, on the same circle: below 1.0, so the slope fails the screen. Every slice takes its undrained strength in stage 2, so the factor multiplies all of it, and F is 0.8 times 1.192.
 
-Excel starter file: [seismic_infslope.xlsx](files/seismic_infslope.xlsx)<br>
-Excel solution file: [seismic_infslope_KEY.xlsx](files/seismic_infslope_KEY.xlsx)
+**5.** F = 1.052 (1.314 with a strength factor of 1), so the slope passes. The interpolation moves each slice's strength from the K<sub>c</sub> = 1 envelope toward the drained envelope (φ′ = 34°), by its stress ratio at consolidation, and at the stresses on most of this circle the drained envelope lies well above the K<sub>c</sub> = 1 envelope. The verdict turns on the stage 2 strength: the K<sub>c</sub> = 1 envelope is the one Table 10.4 uses and the conservative one, and the interpolation is the procedure the text describes. With F this close to 1.0 either way, the next step is a sliding block analysis.
 
-## Problem 2 - Seismic Analysis with XSLOPE
+**6.** Down (+0.075): F = 1.061. Up (−0.075): F = 1.075. Down governs: it adds 7.5 percent to every slice's weight, and with it to the force driving the slope, while the R envelope's intercept, c<sub>R</sub> = 300 psf, which carries about 40 percent of the strength on this circle, doesn't grow with the weight. Either way F moves by less than 1 percent, which is why k<sub>v</sub> is usually neglected.
 
-In this problem, we will use XSLOPE to perform seismic slope stability analyses. The seismic coefficient ($k_h$) is entered on the **main** sheet of the Excel input template. This applies a horizontal pseudo-static force to each slice during the limit equilibrium analysis.
+## Problem 2 - The Yield Coefficient and the Sliding Block
 
-After preparing each set of inputs, launch the XSLOPE Google Colab notebook for stability analysis and upload your Excel input file and solve:
+Continue with your one-stage model from Problem 1, with k<sub>v</sub> back at 0. The site is Brigham Young University, Provo, at latitude 40.2518 and longitude −111.6493. We'll look up its peak ground accelerations on rock together:
 
-<a href="https://colab.research.google.com/github/njones61/xslope/blob/main/notebooks/xslope_lem.ipynb" target="_"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+1. Open the U.S. Geological Survey's [Earthquake Hazard Toolbox](https://earthquake.usgs.gov/nshmp/){:target="_blank"} and its [Dynamic Hazard Curves](https://earthquake.usgs.gov/nshmp/hazard/dynamic){:target="_blank"} application.
+2. Set **Model** to `Conterminous U.S. 2023.R2`. The tool opens on the 2018 edition.
+3. Enter the **Latitude** and **Longitude**.
+4. Leave **Site Class Presets** on `BC (Vs30 760)`, the site class for rock.
+5. Click **Plot**. On the **Response Spectrum Data** tab, read the **PGA** column in the rows `475 (10% in 50)` and `2475 (2% in 50)`.
 
-### Part a - Simple Slope with Foundation and Seismic Load
+Then, in XSLOPE:
 
-For this problem, we will analyze a simple slope with a foundation layer under seismic loading conditions. The geometry of the problem is shown below:
+1. Click **Run → Run LEM…** with **Find the yield coefficient k_y** ticked (Spencer, **Auto search**). The Log gives k<sub>y</sub> on two circles. How far apart are they? Is k<sub>y</sub> above or below 0.15, and how does that fit Problem 1's F = 1.068?
 
-![simple_foundation.png](images/simple_foundation.png)
+2. Click **Run → Newmark…**. Choose [anderson_dam_1989_243.txt](files/anderson_dam_1989_243.txt) with **Browse…**, the 1989 Loma Prieta earthquake recorded below Anderson Dam. Set **Scaling** to **Target peak acceleration (g)** at BYU's 2% in 50 years PGA. **Yield coefficient k_y** is filled from step 1. Click **Run**. What is D, and which direction of the record governs? Is it within Hynes-Griffin and Franklin's tolerable 1 m?
 
-Download the following Excel template which has the problem already set up:
+3. Now the 10% in 50 years PGA. Before you run it, what D do you expect? Run it to check.
 
-[seismic_foundation.xlsx](files/seismic_foundation.xlsx)
+Solution: the one-stage solution from Problem 1, [xslope_dwb_slope_ONE_STAGE_solution.xlsx](files/xslope_dwb_slope_ONE_STAGE_solution.xlsx)
 
-Do the following:
+**The site.** PGA = 0.174 g at 10% in 50 years and 0.525 g at 2% in 50 years. With **Model** left on the 2018 edition, the 2% value reads 0.623 g.
 
-1. Following the guidelines in the text, apply a strength reduction factor of 0.8 to the undrained shear strength. 
-   Leave 
-   the other 
-   parameters 
-   unchanged.
-2. Upload the template to XSLOPE and solve for the static factor of safety (no seismic load, $k_h = 0$).
-3. Edit $k_h = 0.1$ on the **main** sheet and re-solve. Compare the factor of safety to the static case.
-4. Increase the seismic coefficient to $k_h = 0.2$ and solve again. Note the change in factor of safety and the location of the critical circle.
+**1.** k<sub>y</sub> = 0.1864 on the static critical circle (F = 1.534 with no seismic force), and 0.1818 on the circle with the lowest yield coefficient, which comes out a little farther back, at x = 93 against 86. They differ by 2.5 percent. k<sub>y</sub> is above 0.15, as it must be: at k<sub>h</sub> = 0.15 the slope still had F above 1, so it takes a larger coefficient to bring F down to 1.
 
-**Note**: You could modify the seismic coefficient in the Excel file and re-upload to the Colab notebook each time, but this can be time consuming. Instead, you can modify the k_h value directly in the notebook code. Add a new cell just before the cell that computes the solution and add the following code:
+**2.** D = 4.64 in at 0.525 g, with the record's positive accelerations pushing the block downslope (11 slip episodes); the other way it is 1.99 in. That is about 12 cm, well within 1 m.
 
-```python
-# Change the seismic k value
-slope_data['k_seismic'] = 0.1
-```
+**3.** D = 0. Scaled to 0.174 g, the record's peak never reaches k<sub>y</sub>g = 0.182 g, so the block never slides.
 
-Run the cell after modifying it, and then run the rest of the notebook to solve with the new seismic coefficient.
+## Problem 3 - After the Earthquake
 
-Solution: [seismic_foundation_KEY.xlsx](files/seismic_foundation_KEY.xlsx)
+This is the earth dam from the [rapid drawdown exercise](../08_rapid/rapid_class.md), with the reservoir at full pool, El. 302:
 
-### Part b - Johnson Reservoir with Seismic Load
+![earth_dam.png](../04_xslope/images/earth_dam.png){width="950"}
 
-In this problem, we will analyze the Johnson Reservoir dam under seismic loading conditions. Since this is a 
-constructed embankment, we will use the R-envelopes for the core and foundation layers. This approach uses pre-earthquake loading conditions (pore pressures and effective stresses) to scale an undrained strength to use in the analysis. The geometry of the problem is shown below:
+Suppose the foundation sand is loose, with (N<sub>1</sub>)<sub>60</sub> = 8, and liquefies in the earthquake. After the shaking, its strength is the liquefied strength ratio times the vertical effective stress before the earthquake. Olson and Stark (2002) correlate the ratio with the blow count: s<sub>u</sub>(liq)/σ′<sub>vo</sub> = 0.03 + 0.0075 (N<sub>1</sub>)<sub>60</sub> = 0.09.
 
-![johnson_res.png](../../unit1/10_xslope_unconfined/images/johnson_res.png){width="900"}
+Open this file, the starting model of the rapid drawdown exercise, with the full pool as **Seep BC** Set 1:
 
-Download the following Excel template which has the dam geometry, seepage boundary conditions, and distributed loads already set up:
+[xslope_earth_dam_quake.xlsx](files/xslope_earth_dam_quake.xlsx)
 
-[seismic_johnson_res.xlsx](files/seismic_johnson_res.xlsx)
+1. In **Seepage** mode, build the mesh with the default settings, and click **Run → Run Seep…**.
 
-The original material properties are as follows:
+2. In **LEM** mode, click **Run → Run LEM…** (Spencer, **Auto search**, 40 slices, **Rapid drawdown** and the boxes under **Seismic** clear). This is the dam before the earthquake. What is F?
 
-| Material   | $\gamma$ (pcf) | Option | c (psf) | $\phi$ (deg) |
-|:----------:|:-------:|:------:|:-------:|:-------:|
-| Shell      | 130     | mc     | 100     | 35      |
-| Core       | 125     | mc     | 400     | 18      |
-| Foundation | 127     | mc     | 100     | 27      |
+3. In **Materials**, set the sand's **option** to `ratio`, **c/p** to 0.09, and **c** to 0. Leave **u** on `seep`, and k<sub>h</sub> at 0: the shaking is over.
 
-The pore pressure option ($u$) for each material is set to `seep`. First, run the seepage analysis by uploading the Excel file to the XSLOPE seepage notebook and downloading the resulting zip archive:
+4. Run LEM again. What is F, and where does the critical circle go?
 
-<a href="https://colab.research.google.com/github/njones61/xslope/blob/main/notebooks/xslope_seep.ipynb" target="_"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+5. Why must **u** stay on `seep`? Why would a pseudostatic analysis or a sliding block, with the sand's strength before the earthquake, have missed this?
 
-Then upload the zip archive to the LEM notebook:
+Solution: [xslope_earth_dam_quake_solution.xlsx](files/xslope_earth_dam_quake_solution.xlsx)
 
-<a href="https://colab.research.google.com/github/njones61/xslope/blob/main/notebooks/xslope_lem.ipynb" target="_"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+**2.** F = 1.904, the full pool's value from the rapid drawdown exercise, on a circle through the upstream shell from x = −11, in front of the toe, to x = 284 on the crest.
 
-and do the following:
+**4.** F = 1.267, on a deep circle from x = −39 to x = 296 on the crest, down to the bottom of the sand at El. 182. Sixteen of its 41 slices have their bases in the sand, where the strength is now 277 to 608 psf.
 
-#### Static Analysis
+**5.** The ratio multiplies the vertical effective stress before the earthquake, the stress Olson and Stark correlated it with, so the pore pressures from the seepage solution have to stay in. With **u** set to `none`, the sand would get 810 to 1,135 psf, two to three times as much. A pseudostatic analysis or a sliding block holds every strength at its value before the earthquake, so it credits the sand with its full strength (φ′ = 32°) through the shaking and never sees the loss that takes F from 1.904 to 1.267. The Upper San Fernando Dam showed the same thing in 1971.
 
-1. Solve for the static factor of safety ($k_h = 0$).
-2. Note the factor of safety and the location of the critical circle.
-
-#### Seismic Analysis
-
-1. Open the Excel template and change the material properties to:
-
-| Material   | $\gamma$ (pcf) | Option | $c_R$ (psf) | $\phi_R$ (deg) |
-|:----------:|:-------:|:------:|:-----------:|:--------------:|
-| Shell      | 130     | mc     |    1400     |      22.5      |
-| Core       | 125     | mc     |     700     |       12       |
-| Foundation | 127     | mc     |     400     |       18        |
-
-2. Add a seismic coefficient of $k_h = 0.15$ on the first page of the Excel file.
-3. Save and rezip the archive and upload to the LEM notebook. 
-4. Solve and compare to the static factor of safety.
-5. Try to find the value of $k_h$ that results in a factor of safety of approximately 1.0. You can do this by adjusting $k_h$ on the main sheet and re-running the analysis.
-
-See note above in part a for how to modify the seismic coefficient directly in the notebook code to save time.
-
-Solution: [seismic_johnson_res_KEY.zip](files/seismic_johnson_res_KEY.zip)
+Sources: Brady, A. G., and Mork, P. N. (1990). *Loma Prieta, California, Earthquake October 18 (GMT), 1989; Processed Strong-Motion Records, Volume 1*. U.S. Geological Survey Open-File Report 90-247 (the Anderson Dam record, National Strong Motion Project station 1652). Duncan, J. M., Wright, S. G., and Brandon, T. L. (2014). *Soil Strength and Slope Stability*, 2nd ed., Wiley, Chapter 10. Hynes-Griffin, M. E., and Franklin, A. G. (1984). *Rationalizing the Seismic Coefficient Method*. Miscellaneous Paper GL-84-13, U.S. Army Corps of Engineers, Waterways Experiment Station, Vicksburg, MS. Olson, S. M., and Stark, T. D. (2002). "Liquefied strength ratio from liquefaction flow failure case histories." *Canadian Geotechnical Journal*, 39(3), 629–647. U.S. Geological Survey. [Earthquake Hazard Toolbox](https://earthquake.usgs.gov/nshmp/), Conterminous U.S. 2023.R2 model.

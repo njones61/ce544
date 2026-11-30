@@ -1,70 +1,89 @@
-# Homework - Seismic Slope Stability with XSLOPE
+# Homework - Seismic Slope Stability
 
-In this assignment, you will use XSLOPE to perform seismic slope stability analyses a problem from an earlier exercise. 
+Loukidis, Bandini, and Salgado (2003) found the yield coefficient of a homogeneous slope by limit analysis and by the limit equilibrium methods, with the slope dry and with pore pressures. Rocscience reproduces their example as problem 62 of the Slide2 verification manual, and XSLOPE as its verification problem [VP62](https://xslope.org/en/latest/verification/rocscience/#vp62){:target="_blank"}. In this homework you will find the slope's yield coefficient, look up the peak ground accelerations at a site in Salt Lake City, screen the slope there with Hynes-Griffin and Franklin's (1984) method, and compute the Newmark displacement wherever the screen fails. [Tutorial LEM-15](https://xslope.org/en/latest/tutorials/lem15_yield_newmark/){:target="_blank"} shows the yield coefficient and Newmark steps.
 
-![earthdamfig.gif](../04_xslope/images/earthdamfig.gif)
+![loukidis.png](images/loukidis.png){width="880"}
 
-Solve using the XSLOPE Google Colab notebook for stability analysis:
+Record your answers on this answer sheet, which has a section for each part:
 
-<a href="https://colab.research.google.com/github/njones61/xslope/blob/main/notebooks/xslope_lem.ipynb" target="_"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+[seismic_hw_answers.docx](files/seismic_hw_answers.docx)
 
-Note that we have analyzed this slope using both piezometric lines and full 2D finite element seepage analysis. For simplicity, we will use the piezometric line for this problem. You can download an Excel template for this problem here:
+**(a) The yield coefficient, dry**
 
-[earth_dam_seismic.xlsx](files/earth_dam_seismic.xlsx)
+Start with **File → New** in **LEM** mode, and set **Units** to SI in **Global parameters**. Each table of points below is laid out like Studio's editors, x then y, so you can copy its values and paste them in.
 
-## Part 1 - Static Analysis
+The slope is one profile line, from the ground in front of the toe up the 3:1 face and across the crest, over a firm base at El. 0 (**Max depth** = 0):
 
-First, we will perform a static analysis of the slope to establish a baseline factor of safety.
+| x | y |
+|:---:|:---:|
+| 0 | 25 |
+| 35 | 25 |
+| 110 | 50 |
+| 200 | 50 |
 
-a) Upload the Excel input file and run the static analysis using the Colab notebook.
+The material:
 
-b) Note the factor of safety for the downstream side.
+| Parameter | Value |
+|-----------|-------|
+| γ | 20 kN/m³ |
+| option | `mc` |
+| c′ | 25 kPa |
+| φ′ | 30° |
+| u | `none` |
 
-c) Save a PNG of the solution plot.
+Add a starting circle with Xo = 72, Yo = 85, and Depth = 20.
 
-## Part 2 - Site Analysis
+Click **Run → Run LEM…**, leave **Method** on Spencer, **Analysis** on **Auto search**, and **Number of slices** at 40, and tick **Find the yield coefficient k_y**. The Log gives k<sub>y</sub> on the static critical circle and on the circle with the lowest yield coefficient. Run it again with **Method** set to Bishop's Simplified.
 
-Next, we will go through the process of establishing a site-specific seismic coefficient ($k_h$) for our site. 
+Loukidis et al. (2003, Table 3) found k<sub>y</sub> = 0.426 by Bishop's method on circles and 0.431 by Spencer's method on irregular surfaces. How do your values compare? Are the two candidate circles far apart? Save a PNG of the Spencer circle with the lowest k<sub>y</sub>, and save the model with **File → Save As**.
 
-a) Use the USGS Unified Hazard tool [USGS website](https://earthquake.usgs.gov/hazards/interactive/){:target="blank"}. Assume that the dam is located near Litle Rock, Arkansas (use the search tool). Obtain the PGA both of the following return periods:
+Enter your answers in part (a) of the answer sheet.
 
-| Return Period | Variable |
-|:-------------:|:--------:|
-| 2% in 50 years |  PGA_2   |
-| 10% in 50 years |  PGA_10  |
+**(b) The same slope with r<sub>u</sub> = 0.5**
 
-b) Multiply both of PGA values by 0.5 to obtain the seismic coefficient ($k_h$) for both return periods.
+Save the model under a new name. In **Materials**, set **u** to `ru` and **ru** to 0.5, so that the pore pressure at every point is half the vertical stress there. Repeat both runs of part (a). Loukidis et al. found 0.127 by Bishop's method and 0.131 by Spencer's. How do your values compare? Why does the pore pressure lower k<sub>y</sub> so much?
 
-Use a spreadsheet to show the PGA values and your calculation of the seismic coefficients for both return periods. Save this spreadsheet as **seismic_coefficients.xlsx**.
+Enter your answers in part (b) of the answer sheet.
 
-## Part 3 - Seismic Analysis
+**(c) The screen at the site**
 
-a) Since this is a constructed slope, we will use shear strengths from R-envelopes as we did for the Johnson Reservoir problem in the in-class exercise. Update the material properties in your Excel input file to use the following R-envelope values:
+The slope stands at the Utah State Capitol, Salt Lake City, at latitude 40.7774 and longitude −111.8882. Look up its peak ground accelerations on rock, as we did for BYU in class:
 
-| Material | $\gamma$ (pcf) | c$_R$ (psf) | $\phi_R$ (deg) |
-|:--------:|:-------:|:-----------:|:--------------:|
-| Shell    |   125   |    1200     |       22       |
-| Core     |   122   |     600     |       16       |
-| Clay     |   123   |     250     |       15       |
-| Sand     |   127   |    1200     |       22       |
+1. Open the U.S. Geological Survey's [Earthquake Hazard Toolbox](https://earthquake.usgs.gov/nshmp/){:target="_blank"} and its [Dynamic Hazard Curves](https://earthquake.usgs.gov/nshmp/hazard/dynamic){:target="_blank"} application.
+2. Set **Model** to `Conterminous U.S. 2023.R2`. The tool opens on the 2018 edition.
+3. Enter the **Latitude** and **Longitude**.
+4. Leave **Site Class Presets** on `BC (Vs30 760)`, the site class for rock.
+5. Click **Plot**. On the **Response Spectrum Data** tab, read the **PGA** column in the rows `475 (10% in 50)` and `2475 (2% in 50)`.
 
-b) Enter the seismic coefficient ($k_h$) you found in Part 2 into the Excel input file for the PGA_2 return period. Save your Excel input file as **earth_dam_seismic_2.xlsx**.
+Hynes-Griffin and Franklin's (1984) screening method takes the seismic coefficient as half the peak acceleration on rock, k<sub>h</sub> = 0.5 PGA, reduces the strengths to 80 percent, and asks for F ≥ 1.0. The reduction applies to c′ and tan φ′, which gives c′ = 20 kPa and φ′ = 24.79°.
 
-c) Upload the Excel input file and run the seismic analysis using the Colab notebook. Save a PNG of the solution plot.
+Run the screen four times: the dry slope and the slope with r<sub>u</sub> = 0.5, each at the 10% and the 2% in 50 years accelerations. For each, enter the reduced strengths in **Materials** and k<sub>h</sub> in **Global parameters**, and click **Run → Run LEM…** with Spencer, **Auto search**, and **Find the yield coefficient k_y** unticked. Which screens pass?
 
-d) Change the seismic coefficient ($k_h$) to PGA_10 and re-run the analysis. Save a PNG of the solution plot.
+Enter the model edition, the site class, the two PGAs, and the four screens in part (c) of the answer sheet.
+
+**(d) The sliding block**
+
+A slope that fails the screen needs a closer look. For each screen that fails, click **Run → Newmark…**, choose the record [anderson_dam_1989_243.txt](files/anderson_dam_1989_243.txt) with **Browse…** (it is the class's record, the 1989 Loma Prieta earthquake below Anderson Dam), set **Scaling** to **Target peak acceleration (g)** at that screen's PGA, and type the Spencer k<sub>y</sub> from part (a) or (b) in **Yield coefficient k_y**. The sliding block uses the full strengths: the 80 percent belongs to the screen. Click **Run**. The model is in SI units, so D is in centimeters.
+
+What is D, and which direction of the record governs? Hynes-Griffin and Franklin's method tolerates a displacement of 1 m. Is each displacement within it? Save a PNG of the **LEM · Newmark** view for your largest D.
+
+Enter your answers in part (d) of the answer sheet.
+
+**(e) Strengths**
+
+Loukidis et al. analyzed the slope with r<sub>u</sub> = 0.5 using c′ and φ′, its drained strength. Which strengths does the lecture call for in a pseudostatic analysis of a saturated slope, and why? Which way would they move k<sub>y</sub> for a soil that contracts when it is sheared, and for one that dilates?
+
+Enter your answer in part (e) of the answer sheet.
 
 ## Submission
 
-Combine the following files into a zip archive:
+Put the following files in a zip archive:
 
-1. PNG of the solution plot for the static analysis (Part 1)
-2. Excel file with the PGA values and seismic coefficients for both return periods (Part 2)
-3. Excel input file with the R-envelope soil properties and seismic coefficient for PGA_2 (Part 3b)
-4. PNG of the solution plot for the seismic analysis with PGA_2 (Part 3c)
-5. PNG of the solution plot for the seismic analysis with PGA_10 (Part 3d)
+- The dry model from part (a)
+- The model with r<sub>u</sub> = 0.5 from part (b)
+- The answer sheet, with your pictures, saved as a PDF
 
-Upload your zip archive to Canvas.
+Upload the zip archive to Canvas.
 
 !!! note "Do not put your name or NetID in the file"
     Canvas records who submitted each file, so your name is not needed
@@ -78,7 +97,10 @@ Upload your zip archive to Canvas.
 
 | Criteria | Points |
 |----------|:------:|
-| Part 1: Static analysis FS and solution plot | 6 |
-| Part 2: PGA values and seismic coefficients for both return periods | 6 |
-| Part 3a-b: R-envelope properties applied, Excel file with PGA_2 | 9 |
-| Part 3c-d: Seismic analysis solution plots for PGA_2 and PGA_10 | 9 |
+| Part A: Model as given, k<sub>y</sub> by Spencer and Bishop on both candidate circles, compared with Loukidis et al. | 7 |
+| Part B: k<sub>y</sub> with r<sub>u</sub> = 0.5 by both methods, compared with Loukidis et al., and why the pore pressure lowers it | 5 |
+| Part C: The site's PGAs, with the model edition and site class; k<sub>h</sub> and F for the four screens, and which pass | 9 |
+| Part D: D for each screen that fails, its governing direction, and whether it is within 1 m | 6 |
+| Part E: The strengths the lecture calls for, and which way they would move k<sub>y</sub> | 3 |
+
+Sources: Brady, A. G., and Mork, P. N. (1990). *Loma Prieta, California, Earthquake October 18 (GMT), 1989; Processed Strong-Motion Records, Volume 1*. U.S. Geological Survey Open-File Report 90-247 (the Anderson Dam record, National Strong Motion Project station 1652). Duncan, J. M., Wright, S. G., and Brandon, T. L. (2014). *Soil Strength and Slope Stability*, 2nd ed., Wiley, Chapter 10. Hynes-Griffin, M. E., and Franklin, A. G. (1984). *Rationalizing the Seismic Coefficient Method*. Miscellaneous Paper GL-84-13, U.S. Army Corps of Engineers, Waterways Experiment Station, Vicksburg, MS. Loukidis, D., Bandini, P., and Salgado, R. (2003). "Stability of seismically loaded slopes using limit analysis." *Géotechnique*, 53(5), 463–479. Newmark, N. M. (1965). "Effects of earthquakes on dams and embankments." *Géotechnique*, 15(2), 139–160. Rocscience Inc. [*Slide2 Slope Stability Verification Manual*](https://www.rocscience.com/help/slide2/verification-theory/verification-manuals), problem 62. U.S. Geological Survey. [Earthquake Hazard Toolbox](https://earthquake.usgs.gov/nshmp/), Conterminous U.S. 2023.R2 model.
