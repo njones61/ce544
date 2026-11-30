@@ -75,8 +75,7 @@ nav:
     - Study Guide - Seepage Analysis: unit1/study_guide.md
   - Unit 2 - Slope Stability:
     - Causes of Slope Failure and Shear Strength:
-        - Pre-Class (Causes): unit2/01_causes/causes_read.md
-        - Pre-Class (Shear Strength): unit2/01_causes/shear_read.md
+        - Pre-Class: unit2/01_causes/causes_read.md
         - In-Class: unit2/01_causes/causes_class.md
         - Homework: unit2/01_causes/causes_hw.md
     - Limit Equilibrium Method - Part 1 :
