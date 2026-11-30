@@ -73,7 +73,7 @@ Python starter file: <a href="https://colab.research.google.com/github/njones61/
 
 a. How long after the pump starts is the pit dewatered? Use the Theis equation in the $H^2 - h^2$ form from Problem 2.
 
-b. What are the heads at the pit and at the well after **3** days of pumping?
+b. What are the heads at the pit and at the well after **3** days of pumping? Compare each drawdown with $H$: is the $H^2 - h^2$ form reliable at the pit, and at the well?
 
 c. After 3 days, the power fails and the pump stops. Superposition works in time as well as in space: after the pump stops at $t_p$, the head is the same as if the well kept pumping $q$ and a second well at the same spot started pumping $-q$ at $t_p$:
 
@@ -110,6 +110,6 @@ Combine your PDFs, spreadsheets, and *.ipynb notebook files into a single zip ar
 | Problem 2b: Transient cross sections at 1 and 30 days | 3 |
 | Problem 2c: Pumping time for R = 3,000 ft | 2 |
 | Problem 3a: Time to dewater the pit | 2 |
-| Problem 3b: Heads at 3 days | 1 |
+| Problem 3b: Heads at 3 days, and whether the $H^2 - h^2$ form holds at each | 1 |
 | Problem 3c: Recovery plot, time to rise above the required level, and its meaning | 5 |
 | Documentation and work shown clearly | 2 |

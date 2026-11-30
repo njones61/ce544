@@ -23,4 +23,6 @@ The Earth Dam with Core, Filter, and Drain problem corresponds to the following 
 In this case, we will go through the process of deriving the geometry (point coordinates) of the cross section from 
 the image. Enter the resulting profile lines, material properties, and boundary conditions in Studio.
 
+Worksheet for the coordinates and the conductivities: [damwithfilterdrain.xlsx](files/damwithfilterdrain.xlsx)
+
 Solution: [xslope_earth_dam2.xlsx](https://xslope.org/en/latest/seep/files/xslope_earth_dam2.xlsx)

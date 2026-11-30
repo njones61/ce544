@@ -8,7 +8,7 @@ Record your answers on this answer sheet, which has a section for each problem:
 
 ## Problem 1 - A Block Wall
 
-A wall of six dry-stacked concrete blocks, 3.6 m high, retaining granular fill. Each contact is a joint with no cohesion: the base (φ = 28°), the back face against the fill (φ = 24°), and the five joints between courses (φ = 35°).
+A wall of six dry-stacked concrete blocks, 3.6 m high, retaining granular fill. Each contact is a joint with no cohesion: the base (φ = 28°), the back face against the fill (φ = 24°), and the five joints between courses (φ = 35°). These friction angles are lower than those of the wall in the lecture and Tutorial FEM-3, so the answers differ.
 
 ![block_wall.png](images/block_wall.png){width="971"}
 
