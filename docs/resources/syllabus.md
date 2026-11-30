@@ -73,13 +73,9 @@ Announcements go out through Canvas, and Canvas emails them to you unless you tu
 
 ## Textbooks
 
-**Required**: _Soil Strength and Slope Stability, 2nd Edition_, Duncan, Wright, and Brandon
+_Soil Strength and Slope Stability, 2nd Edition_, Duncan, Wright, and Brandon, covers the slope stability half of the course. It is available online for free through the BYU library, as described in the [Textbook](./textbook.md) section.
 
-We will use text primarily during the second part of the semester. You can access this textbook for free through the BYU library as described in the [Textbook](./textbook.md) section.
-
-**Optional**: _Construction Dewatering and Groundwater Control_, Powers, Et al.
-
-Good reference on dewatering issues
+_Construction Dewatering and Groundwater Control_, Powers et al., is a good reference on dewatering.
 
 **Optional**: _Seepage, Drainage, and Flow Nets_, Cedergren.
 
