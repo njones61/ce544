@@ -40,6 +40,10 @@ table th {
 
 
 /* Lecture video players on the pre-class pages: full content width, 16:9 */
+.video {
+    margin-bottom: 24px;
+}
+
 .video iframe {
     width: 100%;
     aspect-ratio: 16 / 9;
