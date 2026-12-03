@@ -14,7 +14,22 @@ b) Assuming n<sub>e</sub> = 0.2, what is the travel time [yrs] for the leachate 
 Excel starter file: [clayliner.xlsx](files/clayliner.xlsx)<br>
 Excel solution: [clayliner_key.xlsx](files/clayliner_key.xlsx) 
 
-## Part 2 - Cutoff Wall
+## Part 2 - Two Soils in a Tube
+
+A horizontal tube between two reservoirs holds 2 ft of soil A and 2 ft of soil B in series. The reservoirs hold the water 4.0 ft and 6.5 ft above the datum. Points A, B, C, and D are on the tube's axis, 1.5 ft above the datum: A and D at the ends, B at the contact between the soils, and C halfway through soil B.
+
+![two_soils.png](images/two_soils.png){width="685"}
+
+a) What are the equivalent hydraulic conductivity of the tube and the discharge velocity through it [ft/day]?
+
+b) How much head is lost in each soil? Why does one soil lose more than the other?
+
+c) Find the total head, elevation head, pressure head, and pore pressure at A, B, C, and D. Use γ<sub>w</sub> = 62.4 pcf.
+
+Excel starter file: [two_soils.xlsx](files/two_soils.xlsx)<br>
+Excel solution: [two_soils_KEY.xlsx](files/two_soils_KEY.xlsx)
+
+## Part 3 - Cutoff Wall
 
 A confined sand, 25 ft thick, lies between a clay layer and the bedrock. A river on the left and a drain on the right both cut through the clay into the sand, 600 ft apart, and they hold the head in the sand at 32 ft and 26 ft above the bedrock. To cut the seepage, a soil-bentonite cutoff wall 3 ft wide is built through the sand halfway between them and keyed into the bedrock. A wall like this is built by digging a trench under bentonite slurry, which holds the trench open, and backfilling it with a mix of soil and bentonite; the finished wall has a very low hydraulic conductivity.
 
