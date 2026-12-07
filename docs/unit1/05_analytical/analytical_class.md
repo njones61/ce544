@@ -58,7 +58,7 @@ where:
 
 >>$L = \dfrac{d}{cos(\alpha)}-\sqrt{\dfrac{d^2}{cos^2(\alpha)}-\dfrac{H^2}{sin^2(\alpha)}}$
 
-Solve for the flow rate (q) using the set of parameters contained in the following Excel file. The lecture works this dam step by step with the pool at H = 8 m, so check your L and q against it.
+Solve for the flow rate (q) using the set of parameters contained in the following Excel file. The worked solution, [analytical_example.pptx](files/analytical_example.pptx), steps through this dam with the pool at H = 8 m, so check your L and q against it.
 
 Then raise the pool:
 
@@ -71,3 +71,5 @@ c) What do the plots show about how the seepage and the exit point c change as t
 Excel starter file: [earthdam.xlsx](files/earthdam.xlsx)
 
 Excel solution: [earthdam_KEY.xlsx](files/earthdam_KEY.xlsx)
+
+Worked solution: [analytical_example.pptx](files/analytical_example.pptx)
