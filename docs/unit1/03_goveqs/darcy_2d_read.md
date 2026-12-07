@@ -6,4 +6,8 @@ So far Darcy's law has been one-dimensional, along a single flow path. This lect
 
 **Slides:** [multidim.pptx](files/multidim.pptx)
 
-<!-- Video: add the lecture's playlist embed here when it is recorded. -->
+The lecture is 11 minutes.
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLYdXNMajUZP0" title="Darcy's Law in Multiple Dimensions" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
