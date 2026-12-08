@@ -6,4 +6,8 @@ A flow net is a graphical solution of the governing equation for two-dimensional
 
 **Slides:** [flownets.pptx](files/flownets.pptx)
 
-<!-- Video: add the lecture's playlist embed here when it is recorded. -->
+The lecture is in three parts, 29 minutes in all. The player runs them in order.
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLUX0YkdR515o" title="Flow Nets" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
