@@ -4,6 +4,6 @@ This lecture shows how a finite element program solves a seepage problem: how th
 
 ## Video
 
-**Slides:** [finelem.pptx](files/finelem.pptx)
+**Slides:** [fe_seep.pptx](files/fe_seep.pptx)
 
 <!-- Video: add the lecture's playlist embed here when it is recorded. -->
