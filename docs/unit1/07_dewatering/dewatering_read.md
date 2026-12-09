@@ -6,4 +6,8 @@ Construction dewatering lowers the water table so an excavation can be built in 
 
 **Slides:** [dewatering.pptx](files/dewatering.pptx)
 
-<!-- Video: add the lecture's playlist embed here when it is recorded. -->
+The lecture is in two parts, 31 minutes in all. The player runs them in order.
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLXztJPR3J3L0" title="Construction Dewatering" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
