@@ -6,4 +6,8 @@ This lecture introduces XSLOPE, the program we'll use for the rest of the course
 
 **Slides:** [xseep.pptx](files/xseep.pptx)
 
-<!-- Video: add the lecture's playlist embed here when it is recorded. -->
+The player runs the lecture's parts in order.
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLauMGGYYtzAc" title="Seepage Analysis in XSLOPE" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
