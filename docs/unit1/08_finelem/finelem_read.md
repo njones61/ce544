@@ -6,4 +6,8 @@ This lecture shows how a finite element program solves a seepage problem: how th
 
 **Slides:** [fe_seep.pptx](files/fe_seep.pptx)
 
-<!-- Video: add the lecture's playlist embed here when it is recorded. -->
+The lecture is in two parts. The player runs them in order.
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLfVSQKTQzfzY" title="Finite Element Method for Seepage" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
