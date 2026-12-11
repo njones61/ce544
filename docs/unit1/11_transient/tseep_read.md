@@ -6,4 +6,8 @@ So far every seepage problem has been steady: the heads stay the same with time.
 
 **Slides:** [tseep.pptx](files/tseep.pptx)
 
-<!-- Video: add the lecture's playlist embed here when it is recorded. -->
+The lecture is 16 minutes.
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLb6h0Oz4_1JU" title="Transient Seepage Analysis" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
