@@ -21,7 +21,7 @@ nav:
   - Home: index.md
   - Class Resources:
     - Syllabus: resources/syllabus.md
-    - Case Study: resources/casestudy.md
+    - Term Project: resources/casestudy.md
     - Textbook: resources/textbook.md
     - XSLOPE: resources/xslope.md
     - Equations: resources/eq_sheet.md
