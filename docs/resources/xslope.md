@@ -6,7 +6,7 @@ We will use XSLOPE Studio for most of the modeling in this class. It is a free d
 
 ## Install it
 
-Download XSLOPE Studio from the [installation page](https://xslope.org/en/latest/getting_started/install/){:target="_blank"} and install it before the first class. Studio tells you when a new version is available. Keep it up to date during the semester.
+Download XSLOPE Studio from the [installation page](https://xslope.org/en/latest/getting_started/install/){:target="_blank"} and install it before class on Thursday, February 4, when we use it for the first time. Studio tells you when a new version is available. Keep it up to date during the semester.
 
 ## What we will use it for
 
