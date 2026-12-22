@@ -4,7 +4,7 @@
 
 As the name implies, we will cover two main topics: seepage and slope stability. The two topics are related since seepage and slope stability analyses are often done in tandem.
 
-Seepage analysis can take many forms, but the type of analysis we will be doing in this class is the analysis of seepage through vertical profiles, i.e., vertical cross-sections through dams, levees, embankments, etc. We will look at analytical solutions, graphical solutions (flow nets), and numerical solutions (both finite difference and finite element analysis). We will also look at the uses wells for construction dewatering.
+Seepage analysis can take many forms, but the type of analysis we will be doing in this class is the analysis of seepage through vertical profiles, i.e., vertical cross-sections through dams, levees, embankments, etc. We will look at analytical solutions, graphical solutions (flow nets), and numerical solutions (finite element analysis). We will also look at the use of wells for construction dewatering.
 
 Slope stability analysis is the process of analyzing slopes and embankments to determine the factor of safety against slope failure. It is routinely performed on dams, levees, excavations (cuts for highways, etc.), mine tailings, and embankments. Most stability analyses are performed with the aid of a specialized computer program, but we will look at simple cases that can be solved with charts, equations, or spreadsheets.
 
@@ -18,13 +18,12 @@ After successfully completing this course, you should:
 3. Be able to create and interpret graphical solutions (flow nets) to the governing equations.
 4. Be able to apply analytical solutions to the governing equations, including well equations.
 5. Be able to apply analytical solutions to construction dewatering problems.
-6. Understand the finite difference solution and be able to create finite difference solutions in Excel.
-7. Understand how the finite element method works and how the finite element equations are formulated.
-8. Be able to apply finite element software to solve complex seepage analysis problems.
-9. Understand the basic concepts of the limit equilibrium method of slope stability.
-10. Be able to apply slope stability charts for simple problems.
-11. Be able to apply slope stablity software (such as UTEXAS) for common slope stablility problems.
-12. Be able to solve special cases of slope stability including, reinforced slopes, rapid drawdown, and seismic 
+6. Understand how the finite element method works and how the finite element equations are formulated.
+7. Be able to apply finite element software to solve complex seepage analysis problems.
+8. Understand the basic concepts of the limit equilibrium method of slope stability.
+9. Be able to apply slope stability charts for simple problems.
+10. Be able to apply slope stability software (XSLOPE) to common slope stability problems.
+11. Be able to solve special cases of slope stability including, reinforced slopes, rapid drawdown, and seismic 
     conditions.
 
 ## Lecture Format
