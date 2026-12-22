@@ -14,27 +14,19 @@ We will use XSLOPE Studio for most of the modeling in both topics. In the term p
 
 After successfully completing this course, you should be able to:
 
-**Seepage**
-
-1. Calculate total head, pressure head, and pore pressure, and use Darcy's law to find flow through uniform and layered soils.
-2. Explain the governing equations for groundwater flow and choose the boundary conditions for a problem.
-3. Draw a flow net and use it to find flow rates and pore pressures.
-4. Use analytical solutions for flow through confined and unconfined sections and earth dams, and state their assumptions.
-5. Use well equations to interpret pumping tests and design a construction dewatering system.
-6. Explain how the finite element method solves a seepage problem.
-7. Build steady and transient seepage models in XSLOPE, and check whether the results are reasonable.
-
-**Slope stability**
-
-8. Explain what causes slopes to fail, and choose between drained and undrained strengths.
-9. Calculate a factor of safety with the infinite slope equations and the method of slices, and explain how the limit equilibrium methods differ.
-10. Build a slope stability model in XSLOPE, find the critical surface, and check the results.
-11. Design slope reinforcement, including geosynthetics, soil nails, tiebacks, piles, and walls.
-12. Use the pore pressures from a seepage analysis in a slope stability analysis, including rapid drawdown.
-13. Analyze a slope for earthquake loading.
-14. Estimate the probability of failure of a slope from the uncertainty in its inputs.
-15. Use finite element strength reduction to find a factor of safety, and compare it with limit equilibrium.
-16. Back-analyze a slope failure and design a repair.
+1. Apply Darcy's law and hydraulic head concepts to seepage problems.
+2. Explain the governing equations for groundwater flow.
+3. Draw and interpret flow nets.
+4. Apply analytical solutions and well equations, including to construction dewatering.
+5. Explain how the finite element method works.
+6. Analyze steady and transient seepage with XSLOPE.
+7. Select the right shear strength for a slope stability analysis.
+8. Calculate a factor of safety with the limit equilibrium method.
+9. Analyze slope stability with XSLOPE, using limit equilibrium and finite elements.
+10. Design slope reinforcement.
+11. Analyze slopes for rapid drawdown and earthquakes.
+12. Estimate the reliability of a slope.
+13. Back-analyze a slope failure and design a repair.
 
 ## Lecture Format
 
