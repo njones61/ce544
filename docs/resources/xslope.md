@@ -1,17 +1,24 @@
 # XSLOPE
 
-This semester we will be using a special Python package called `xslope`. XSLOPE is a free and open-source Python package that is designed to be used in seepage and slope stability analysis. The documentation for XSLOPE can be found at: [xslope.org](https://xslope.org/){target='_blank'}.
+We will use XSLOPE Studio for most of the modeling in this class. It is a free desktop program for seepage and slope stability analysis, and it runs on Windows and macOS.
 
-XSLOPE can be installed using `pip`:
+[![XSLOPE Studio](https://xslope.org/en/latest/studio/images/studio_main_window.png){width="900"}](https://xslope.org/){:target="_blank"}
 
-```
-pip install xslope
-```
+## Install it
 
-We will typically use XSLOPE via a set of custom Colab notebooks:
+Download XSLOPE Studio from the [installation page](https://xslope.org/en/latest/getting_started/install/){:target="_blank"} and install it before the first class. Studio tells you when a new version is available. Keep it up to date during the semester.
 
-Seepage: <a href="https://colab.research.google.com/github/njones61/xslope/blob/main/notebooks/xslope_seep.ipynb" target="_"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+## What we will use it for
 
-Slope Stability: <a href="https://colab.research.google.com/github/njones61/xslope/blob/main/notebooks/xslope_lem.ipynb" target="_"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
+- Steady and transient seepage
+- Limit equilibrium slope stability, including reinforcement, piles, rapid drawdown, earthquakes, and reliability
+- Finite element slope stability
+- The [term project](casestudy.md)
 
-Links to these notebooks will be posted on the course website in selected exercises and homework asssignments.
+When an exercise or homework comes with an XSLOPE file, download it and open it in Studio with **File → Open**.
+
+## Help
+
+- [Documentation](https://xslope.org/){:target="_blank"}: how each analysis works and what each input means
+- [Tutorials](https://xslope.org/en/latest/tutorials/){:target="_blank"}: step-by-step models, from a simple embankment to rapid drawdown
+- [Videos](https://xslope.org/en/latest/videos/){:target="_blank"}: short walkthroughs in Studio

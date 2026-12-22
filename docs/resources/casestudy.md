@@ -35,7 +35,7 @@ Read your sources and submit a one- to two-page inventory of what they give you:
 ## Analysis
 
 1. **Build the model.** Enter the cross-section, soils, and water conditions at the time of failure.
-2. **Back-analyze the failure.** Adjust the uncertain strength until the lowest factor of safety is 1.0. Compare your critical surface with the observed one, and your strength with the published values.
+2. **Back-analyze the failure.** Adjust the uncertain strength until the lowest factor of safety is 1.0. XSLOPE has a [back-analysis tool](https://xslope.org/en/latest/parametric/back_analysis/){:target="_blank"} that can do this for you. Compare your critical surface with the observed one, and your strength with the published values.
 3. **Test your assumptions.** For each value the sources don't give, state what you assumed and why. Then run the model with a reasonable low and high value, and report how much your answer changes.
 4. **Design a repair.** Choose a target factor of safety and give a reason for it. Add the repair to your model using the back-analyzed strength, and size it to meet the target. If the slope was actually repaired, compare your design with what was built.
 
