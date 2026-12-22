@@ -2,13 +2,13 @@
 
 ## Course Objectives
 
-This course covers seepage and slope stability. The two go together because the water pressure in a slope has a large effect on whether it stands.
+As the name implies, we will cover two main topics: seepage and slope stability. The two topics are related since seepage and slope stability analyses are often done in tandem.
 
-The first half is seepage: how water moves through dams, levees, foundations, and excavations. We start with hydraulic head and Darcy's law, solve problems with flow nets and analytical solutions, use well equations to design construction dewatering systems, and then use the finite element method for steady and transient problems.
+**Seepage analysis** can take many forms, but the type of analysis we will be doing in this class is the analysis of seepage through vertical profiles, i.e., vertical cross-sections through dams, levees, embankments, etc. We will look at analytical solutions, graphical solutions (flow nets), and numerical solutions (steady and transient finite element analysis). We will also look at the use of wells for construction dewatering.
 
-The second half is slope stability: why slopes fail, what strength to use, and how to calculate the factor of safety. We cover the limit equilibrium methods, first by hand and in spreadsheets and then in software, followed by reinforcement, piles and walls, rapid drawdown, earthquakes, reliability, and finite element slope stability.
+**Slope stability analysis** is the process of analyzing slopes and embankments to determine the factor of safety against slope failure. It is routinely performed on dams, levees, excavations (cuts for highways, etc.), mine tailings, and embankments. Most stability analyses are performed with the aid of a specialized computer program, but we will start with simple cases that can be solved with equations or spreadsheets. We will then look at reinforcement, piles and walls, rapid drawdown, earthquakes, reliability, and finite element slope stability.
 
-We use XSLOPE Studio for most of the modeling in both halves. In the term project, you will use it to back-analyze a real slope failure and design a repair.
+We will use XSLOPE Studio for most of the modeling in both topics. In the term project, you will use it to back-analyze a real slope failure and design a repair.
 
 ## Course Outcomes
 
