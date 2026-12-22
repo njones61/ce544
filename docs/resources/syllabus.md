@@ -4,36 +4,37 @@
 
 As the name implies, we will cover two main topics: seepage and slope stability. The two topics are related since seepage and slope stability analyses are often done in tandem.
 
-Seepage analysis can take many forms, but the type of analysis we will be doing in this class is the analysis of seepage through vertical profiles, i.e., vertical cross-sections through dams, levees, embankments, etc. We will look at analytical solutions, graphical solutions (flow nets), and numerical solutions (both finite difference and finite element analysis). We will also look at the uses wells for construction dewatering.
+**Seepage analysis** can take many forms, but the type of analysis we will be doing in this class is the analysis of seepage through vertical profiles, i.e., vertical cross-sections through dams, levees, embankments, etc. We will look at analytical solutions, graphical solutions (flow nets), and numerical solutions (steady and transient finite element analysis). We will also look at the use of wells for construction dewatering.
 
-Slope stability analysis is the process of analyzing slopes and embankments to determine the factor of safety against slope failure. It is routinely performed on dams, levees, excavations (cuts for highways, etc.), mine tailings, and embankments. Most stability analyses are performed with the aid of a specialized computer program, but we will look at simple cases that can be solved with charts, equations, or spreadsheets.
+**Slope stability analysis** is the process of analyzing slopes and embankments to determine the factor of safety against slope failure. It is routinely performed on dams, levees, excavations (cuts for highways, etc.), mine tailings, and embankments. Most stability analyses are performed with the aid of a specialized computer program, but we will start with simple cases that can be solved with equations or spreadsheets. We will then look at reinforcement, piles and walls, rapid drawdown, earthquakes, reliability, and finite element slope stability.
+
+We will use XSLOPE Studio for most of the modeling in both topics. In the term project, you will use it to back-analyze a real slope failure and design a repair.
 
 ## Course Outcomes
 
-After successfully completing this course, you should:
+After successfully completing this course, you should be able to:
 
-1. Be able to apply Darcy's law to solve basic problems related to flow through porous media.
-2. Understand the governing equations for 2D and 3D groundwater flow, including what simplifying assumptions are used 
-   in the derivation of the equations.
-3. Be able to create and interpret graphical solutions (flow nets) to the governing equations.
-4. Be able to apply analytical solutions to the governing equations, including well equations.
-5. Be able to apply analytical solutions to construction dewatering problems.
-6. Understand the finite difference solution and be able to create finite difference solutions in Excel.
-7. Understand how the finite element method works and how the finite element equations are formulated.
-8. Be able to apply finite element software to solve complex seepage analysis problems.
-9. Understand the basic concepts of the limit equilibrium method of slope stability.
-10. Be able to apply slope stability charts for simple problems.
-11. Be able to apply slope stablity software (such as UTEXAS) for common slope stablility problems.
-12. Be able to solve special cases of slope stability including, reinforced slopes, rapid drawdown, and seismic 
-    conditions.
+1. Apply Darcy's law and hydraulic head concepts to seepage problems.
+2. Explain the governing equations for groundwater flow.
+3. Draw and interpret flow nets.
+4. Apply analytical solutions and well equations, including to construction dewatering.
+5. Explain how the finite element method works.
+6. Analyze steady and transient seepage with XSLOPE.
+7. Select the right shear strength for a slope stability analysis.
+8. Calculate a factor of safety with the limit equilibrium method.
+9. Analyze slope stability with XSLOPE, using limit equilibrium and finite elements.
+10. Design slope reinforcement.
+11. Analyze slopes for rapid drawdown and earthquakes.
+12. Estimate the reliability of a slope.
+13. Back-analyze a slope failure and design a repair.
 
 ## Lecture Format
 
-The course will be taught in a "flipped" format. For each class period, you are expected to carefully study the "pre-class" content, a narrated slide video. Textbook chapters listed with a video are optional reading. In Canvas, each class period is listed under its unit's module, with links to its pre-class content, quiz, in-class exercise, and homework. You should complete the pre-class content before the associated class period. The class period will be used for discussing the pre-class content and working through exercises together. 
+The course will be taught in a "flipped" format. For each class period, you are expected to carefully study the "pre-class" content, a narrated slide video. Textbook chapters listed with a video are optional reading. The class schedule on the Canvas Home page links to each period's pre-class content, quiz, in-class exercise, and homework. You should complete the pre-class content before the associated class period. The class period will be used for discussing the pre-class content and working through exercises together. 
 
 ## Quizzes
 
-There will be pre-class quiz associated with each lecture based on the pre-class content. Each quiz is worth 7 
+There will be a pre-class quiz associated with each lecture based on the pre-class content. Each quiz is worth 7 
 points. The first question, worth 3 points, is "Did you watch the pre-class video?". Then there will be 4 
 questions based on that content, 1 point each, and finally an open response question, worth no points, where you are 
 asked if there was anything from the pre-class content that was not clear that you would like to review in class. The quizzes will 
