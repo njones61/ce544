@@ -27,9 +27,9 @@ It is the solution model from Problem 2 of the seepage/slope stability exercise,
 
     Leave **d** and **psi** at 0 for the shell and the sand, which declares them free-draining. Compare their conductivities with those of the core and the clay. Why can they be treated that way?
 
-2. Switch to **Seepage** mode and open **Seep BC**. On the **Set 2 (rapid drawdown)** tab, press **Add head** twice, and describe the dam after the drawdown with the same three boundaries Set 1 has, with the reservoir at El. 250. Each table of points below is laid out like the editor's, x then y, so you can copy its values and paste them in.
+2. Switch to **Seepage** mode and open **Seep BC**. On the **Set 2 (rapid drawdown)** tab, describe the dam after the drawdown with the same three boundaries Set 1 has, with the reservoir at El. 250. Click **Add boundary** for each one, and set its **Type**, its value, and its points. Each table of points below is laid out like the editor's, x then y, so you can copy its values and paste them in.
 
-    *Head 1, the lowered pool*, with **Head value (ft)** 250:
+    *Head 1, the lowered pool*, with **Type** `head` and **Head value (ft)** 250:
 
     | x | y |
     |:---:|:---:|
@@ -37,14 +37,14 @@ It is the solution model from Problem 2 of the seepage/slope stability exercise,
     | 0 | 227 |
     | 69 | 250 |
 
-    *Head 2, the tailwater*, with **Head value (ft)** 227:
+    *Head 2, the tailwater*, with **Type** `head` and **Head value (ft)** 227:
 
     | x | y |
     |:---:|:---:|
     | 590 | 227 |
     | 740 | 227 |
 
-    *Exit face*:
+    *Exit face 1*, with **Type** `exit face`, which takes no value:
 
     | x | y |
     |:---:|:---:|
@@ -63,7 +63,7 @@ It is the solution model from Problem 2 of the seepage/slope stability exercise,
 
 Set 2 describes the dam long after the drawdown, once it has finished draining and the water inside has settled to the lowered pool. In this part the pool falls at 1 ft/day, and stage 2 reads the pore pressures on the day it reaches El. 250.
 
-1. Save a PNG of **Seep · Solution 2** with **Save…**: clearing Set 2 removes that tab, and step 4 compares with it. Then save the model under a new name. Open **Seep BC**, and on the **Set 2 (rapid drawdown)** tab remove both heads and the exit face's points. The schedule below gives the lowered pool, so Set 2 isn't needed.
+1. Save a PNG of **Seep · Solution 2** with **Save…**: clearing Set 2 removes that tab, and step 4 compares with it. Then save the model under a new name. Open **Seep BC**, and on the **Set 2 (rapid drawdown)** tab select each of the three boundaries and click **Remove boundary**. The schedule below gives the lowered pool, so Set 2 isn't needed.
 
 2. In **Seepage** mode, click **Transient** in the Inputs dock. Rename the first series `pool`, and enter the schedule: full pool for 5 days, then 52 ft of drawdown over 52 days.
 
