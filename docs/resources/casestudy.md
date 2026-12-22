@@ -2,7 +2,7 @@
 
 For the term project, your group will take a slope that failed, rebuild it in XSLOPE from the published record, and find the soil strength that puts its factor of safety at 1.0. This is a back-analysis, and engineers use it after a failure to learn what strength the soil really had. You will then use that strength to design a repair. The project is worth 10% of your grade.
 
-You will work in groups of two or three, and each group takes a different case.
+You will work in a group of two or three. Sign up for a group in Canvas by February 26: open **People**, choose **Term Project Groups**, and join a group. I will place anyone who doesn't have a group by then. Each group takes a different case.
 
 ## Schedule
 
@@ -14,11 +14,11 @@ You will work in groups of two or three, and each group takes a different case.
 | Mon, Apr 12 | Presentation, executive summary, and XSLOPE files |
 | Tue, Apr 13 | Presentations in class |
 
-The case selection, the data check, and the final files are due on Canvas at 11:59 pm, one submission per group.
+Each item is due on Canvas at 11:59 pm, one submission per group.
 
 ## Selecting a case
 
-Pick a case from the [list below](#cases) and post it with your group members' names in the term project discussion on Canvas. Cases are first come, first served.
+Pick a case from the [list below](#cases). One member of the group posts it in the **Term Project Cases** discussion on Canvas, with the names of the group members. Cases are first come, first served.
 
 You can also propose your own. It needs a published source that gives the cross-section, the soil layers, their strengths, and the water conditions at failure. Post the source with your proposal, and wait for my approval before you start.
 
