@@ -27,7 +27,7 @@ The equation sheet is provided on the exam, so this guide does not ask you to me
     * **UU:** every circle the same size, $\phi = 0$; gives $s_u$, the strength in the ground before it drains.
 * **Strength details.**
     * $c'$ is a fitted intercept: fit it over the stresses in your slope.
-    * In NC clay, $s_u$ grows with depth: a value at the top plus a rate, not one average.
+    * In NC clay, $s_u$ grows with depth: model it with the strength at the top and the rate of increase.
     * Large displacement drops OC clay to its residual strength, often half the peak or less.
 * **Which strength to use.**
     * Embankment on soft clay: safer as the clay drains, so the end of construction governs (undrained).
