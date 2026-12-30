@@ -8,7 +8,7 @@ The equation sheet is provided on the exam, so this guide does not ask you to me
 
 * **The stability requirement.** A slope fails when the shear stress driving failure exceeds the shear strength along some surface.
     * It gets there because the strength falls, the stress rises, or both.
-    * This course analyzes slides: a mass of soil moving on a surface of rupture.
+    * A slide is a mass of soil moving on a surface of rupture.
 * **Two lists of causes.** Water is in both, and most failures involve water and clayey soils.
     * **Strength decreases:** rising pore pressure (the most common), cracks, swelling, strain softening, creep, and leached quick clay.
     * **Stress increases:** loads at the crest, water in a crack, a cut or erosion at the toe, a quick drop in the pool, and shaking.
