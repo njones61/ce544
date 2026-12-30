@@ -421,7 +421,7 @@ The equation sheet is provided on the exam, so this guide does not ask you to me
     > B) Uses them, adding strength<br>
     > C) Doubles them as a safety margin<br>
     > D) Stops with an error<br>
-    > **Answer: A).** Suction does add strength, but it can disappear when the soil wets up.
+    > **Answer: A).** Suction does add strength, but it can disappear when the soil gets wet.
 
 21. A zoned dam has a fine sand shell and a compacted clay core. For a 50-day drawdown, the time factor is 10 for the shell and 0.5 for the core. How are they analyzed?
 
