@@ -20,4 +20,10 @@ The lectures cover what you need. For more depth, these chapters of the textbook
 
 **Slides:** [causes.pptx](files/causes.pptx), [strength.pptx](files/strength.pptx)
 
-<!-- Video: add each lecture's playlist embed here when it is recorded. -->
+**Causes of Slope Failure** (25 minutes, in two parts that the player runs in order)
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLJtjkjgQB3Eg" title="Causes of Slope Failure" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+<!-- Video: add the Shear Strength playlist embed here when it is recorded. -->
