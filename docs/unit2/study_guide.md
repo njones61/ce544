@@ -20,6 +20,7 @@ The equation sheet is provided on the exam, so this guide does not ask you to me
 * **Drained or undrained.** Compare how fast the soil drains with how fast it is loaded.
     * Sands drain in minutes; clays take years, so clays are undrained in the short term.
     * Undrained, the water takes the added load: effective stress and strength don't change until it drains.
+* **Direct shear test.** The failure plane is known, so each test gives one point on the envelope: $\sigma'$ and $\tau_f$.
 * **Triaxial tests.**
     * **CD:** drained; gives $c'$ and $\phi'$ directly, but slowly in clay.
     * **CU with $u$ measured:** both envelopes, faster. NC clay: $u$ rises, undrained below drained. OC clay: $u$ falls, undrained above drained.
