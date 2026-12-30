@@ -34,7 +34,7 @@ Build the mesh with linear triangles (tri3), auto-size, 100 divisions.
 
 ## Analysis
 
-Every number in this analysis is one Studio prints: the total flow in the title of a steady solution, and the inflow and outflow in the title of each transient frame. The outflow is the seepage that reaches the land side of the levee. Enter each result, the plot, and each picture in the matching section of the answer sheet; save the pictures with the **Save…** button above the plot.
+Every number in this analysis is one Studio prints: the total flow in the title of a steady solution, and the inflow and outflow in the title of each transient frame. The outflow is the seepage that reaches the land side of the levee. Enter each result, the plot, and each picture in the matching section of the answer sheet; to save a picture, right-click the plot and choose **Save image…**.
 
 1. **Steady flood.** Before the transient run, solve a steady model with the river held at the flood stage, 14 m: set the reservoir value to 14, and in **Run Seep** set **Run type** to **Steady** (once a schedule exists, it defaults to Transient). Record the total flow and save a PNG of the solution, then set the value back to `river`.
 2. **Transient flood.** Run the transient analysis. Step through the daily frames and, for each day from 0 to 20, record the outflow from the frame title and the river stage from the hydrograph.

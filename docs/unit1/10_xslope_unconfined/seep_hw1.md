@@ -25,7 +25,7 @@ Make a table comparing the following results from XSLOPE with the analytical sol
 - The flow rate per unit width of the dam.
 - The height of the exit point above the downstream toe. In XSLOPE, this is where the phreatic surface meets the downstream face. For the analytical solution, it is L sin 30°.
 
-Write a short paragraph explaining why the two solutions differ. Enter your table and paragraph in Problem 1 of the answer sheet. Use the **Save…** button above the plot to save a PNG of the solution, and paste it there too.
+Write a short paragraph explaining why the two solutions differ. Enter your table and paragraph in Problem 1 of the answer sheet. Right-click the plot and choose **Save image…** to save a PNG of the solution, and paste it there too.
 
 ## Problem 2 - Compacted Fill
 

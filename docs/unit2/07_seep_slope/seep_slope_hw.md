@@ -22,7 +22,7 @@ Start with **File → New** in **Seepage** mode, and set the time unit to `day` 
 
 The total heads are measured from the base: 40 ft on the ground beyond the toe, from (0, 40) to (120, 40), and 75 ft on the right side, from (440, 0) to (440, 80). The slope face, from (120, 40) to (200, 80), is free to drain, so make it an exit face. The base, the left side, and the crest carry no flow, so they need no boundary condition.
 
-Build the mesh with the default settings (quadratic triangles, auto-size, 100 divisions), and run the seepage analysis. What is the flow rate? At what elevation does the phreatic surface meet the slope face? Compare your phreatic surface with the book's zero-pressure line in Fig. 6.40, and use the **Save…** button above the plot to save a PNG of the solution.
+Build the mesh with the default settings (quadratic triangles, auto-size, 100 divisions), and run the seepage analysis. What is the flow rate? At what elevation does the phreatic surface meet the slope face? Compare your phreatic surface with the book's zero-pressure line in Fig. 6.40, and save a PNG of the solution: right-click the plot and choose **Save image…**.
 
 The book gives no hydraulic conductivity. Change k1 and k2 to 10 ft/day and run the seepage again. Which of your two answers changes, and which doesn't? Why? Then set k1 and k2 back to 1 ft/day and run it once more.
 

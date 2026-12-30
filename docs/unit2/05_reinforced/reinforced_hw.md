@@ -16,7 +16,7 @@ Open the Excel file in XSLOPE Studio with **File → Open**.
 
 **(a) Slope analysis**
 
-Find the critical factor of safety for the slope without reinforcement, using a circular surface. Run a search from the starting circle in the file, and another with **Grid search** on. Enter both factors of safety in part (a) of the answer sheet. Use the **Save…** button above the plot to save a PNG of the critical solution, and paste it there too.
+Find the critical factor of safety for the slope without reinforcement, using a circular surface. Run a search from the starting circle in the file, and another with **Grid search** on. Enter both factors of safety in part (a) of the answer sheet. Right-click the plot and choose **Save image…** to save a PNG of the critical solution, and paste it there too.
 
 **(b) Reinforcement design**
 

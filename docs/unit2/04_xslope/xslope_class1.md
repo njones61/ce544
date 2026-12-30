@@ -63,4 +63,6 @@ The depth depends on the factor of safety, but only a little, so compute it from
 
 7) Go back to the depth from step 5, and fill the crack by setting **Water in crack** to the same depth. How does the factor of safety compare to the dry crack?
 
-Solutions: [tension_crack_calculations_KEY.xlsx](files/tension_crack_calculations_KEY.xlsx) and [xslope_tension.xlsx](files/xslope_tension.xlsx). F = 1.538 with no crack, 1.399 with a dry crack 7.9 ft deep, 1.486 with a 2 ft crack, and 1.330 with the 7.9 ft crack full of water.
+8) XSLOPE can also find the crack depth for you. Set **Tension crack depth** and **Water in crack** back to 0. In **Materials**, set **t_cut** to 0 for both soils, so they carry no tension. Then tick **Tension cutoff** in **Run LEM…** and run the search. The **Log** gives the depth of the crack. How do the depth and the factor of safety compare with step 5?
+
+Solutions: [tension_crack_calculations_KEY.xlsx](files/tension_crack_calculations_KEY.xlsx) and [xslope_tension.xlsx](files/xslope_tension.xlsx). F = 1.538 with no crack, 1.399 with a dry crack 7.9 ft deep, 1.486 with a 2 ft crack, 1.330 with the 7.9 ft crack full of water, and 1.414 with the tension cutoff, which finds a crack 6.4 ft deep.

@@ -12,7 +12,7 @@ Redo the [double sheetpile problem](../04_flownets/flow_hw.md) using XSLOPE:
 
 ![sheetpile_dual.gif](images/sheetpile_dual.gif)
 
-Extend your mesh 40 ft both upstream and downstream from the sheetpiles (solve the entire problem, not just one half). Use the **Save…** button above the plot to save a PNG of the solution, and paste it into Problem 1 of the answer sheet.
+Extend your mesh 40 ft both upstream and downstream from the sheetpiles (solve the entire problem, not just one half). Right-click the plot and choose **Save image…** to save a PNG of the solution, and paste it into Problem 1 of the answer sheet.
 
 ## Problem 2 - Concrete Cofferdam
 

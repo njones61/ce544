@@ -351,7 +351,7 @@ The equation sheet is provided on the exam, so this guide does not ask you to me
     > D) Whether moment equilibrium is satisfied<br>
     > **Answer: B).** The two functions put the side forces at quite different angles, but F changes very little. That is why Spencer's simpler assumption is usually enough.
 
-12. On a 20 ft clay slope with cohesion only, Spencer gives 1.276 with tension on the bases of the crest slices. An 8 ft dry tension crack gives 1.084. Why did F drop?
+12. On a 20 ft clay slope with cohesion only, Spencer gives 1.282 with tension on the bases of the crest slices. An 8 ft dry tension crack gives 1.084. Why did F drop?
 
     > A) The crack adds weight to the slope<br>
     > B) The crack changes the friction angle<br>

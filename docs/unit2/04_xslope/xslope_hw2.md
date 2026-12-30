@@ -58,7 +58,7 @@ Save the final model, and enter your results in Problem 2 of the answer sheet, w
 
 ## Submission
 
-Save both models from Problem 1 and the final model from Problem 2 with **File → Save As**, and use the **Save…** button above the plot to save each PNG for the answer sheet. Put the three models and the answer sheet, saved as a PDF, in a single zip archive. Upload your zip archive to Canvas.
+Save both models from Problem 1 and the final model from Problem 2 with **File → Save As**, and save each PNG for the answer sheet. Put the three models and the answer sheet, saved as a PDF, in a single zip archive. Upload your zip archive to Canvas.
 
 !!! note "Do not put your name or NetID in the file"
     Canvas records who submitted each file, so your name is not needed

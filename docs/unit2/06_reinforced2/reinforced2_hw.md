@@ -55,7 +55,7 @@ Delete the tieback rows, keep the soldier piles, and find the factor of safety o
 
 **(e) Searches**
 
-Put both supports back, and in **Run LEM…** set **Method** to **Spencer** and **Analysis** to **Auto search**. Run a non-circular search first, which starts from the manual's surface. Then set **Surface** to **Circular** and turn on **Grid search** for a circular search; the circles table holds a starting circle for it. Does either search find a surface more critical than the manual's? Use the **Save…** button above the plot to save a PNG of the critical solution from the non-circular search, and paste it into part (e) of the answer sheet with your answers.
+Put both supports back, and in **Run LEM…** set **Method** to **Spencer** and **Analysis** to **Auto search**. Run a non-circular search first, which starts from the manual's surface. Then set **Surface** to **Circular** and turn on **Grid search** for a circular search; the circles table holds a starting circle for it. Does either search find a surface more critical than the manual's? Right-click the plot and choose **Save image…** to save a PNG of the critical solution from the non-circular search, and paste it into part (e) of the answer sheet with your answers.
 
 ## Submission
 

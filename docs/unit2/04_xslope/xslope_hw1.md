@@ -22,7 +22,7 @@ Use a total unit weight, and let XSLOPE derive the water load: enter the pool as
 
 ## Submission
 
-For each of the three problems, save the model with **File → Save As**, and enter the minimum factor of safety on the answer sheet. Use the **Save…** button above the plot to save a PNG of the solution with the minimum factor of safety, and paste it into the answer sheet. Put the three models and the answer sheet, saved as a PDF, in a single zip archive. Upload your zip archive to Canvas.
+For each of the three problems, save the model with **File → Save As**, and enter the minimum factor of safety on the answer sheet. Right-click the plot and choose **Save image…** to save a PNG of the solution with the minimum factor of safety, and paste it into the answer sheet. Put the three models and the answer sheet, saved as a PDF, in a single zip archive. Upload your zip archive to Canvas.
 
 !!! note "Do not put your name or NetID in the file"
     Canvas records who submitted each file, so your name is not needed

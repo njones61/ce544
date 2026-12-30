@@ -20,7 +20,7 @@ Open this file in XSLOPE Studio: [xslope_reinforced_slope.xlsx](files/xslope_rei
 
 Solution:
 
-**1.** F = 1.589.
+**1.** F = 1.588.
 
 **2.** F = 1.535, 3% below Spencer. With the geogrid in the slope, the two methods give about the same F.
 

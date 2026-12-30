@@ -63,7 +63,7 @@ It is the solution model from Problem 2 of the seepage/slope stability exercise,
 
 Set 2 describes the dam long after the drawdown, once it has finished draining and the water inside has settled to the lowered pool. In this part the pool falls at 1 ft/day, and stage 2 reads the pore pressures on the day it reaches El. 250.
 
-1. Save a PNG of **Seep · Solution 2** with **Save…**: clearing Set 2 removes that tab, and step 4 compares with it. Then save the model under a new name. Open **Seep BC**, and on the **Set 2 (rapid drawdown)** tab select each of the three boundaries and click **Remove boundary**. The schedule below gives the lowered pool, so Set 2 isn't needed.
+1. Save a PNG of **Seep · Solution 2** (right-click the plot and choose **Save image…**): clearing Set 2 removes that tab, and step 4 compares with it. Then save the model under a new name. Open **Seep BC**, and on the **Set 2 (rapid drawdown)** tab select each of the three boundaries and click **Remove boundary**. The schedule below gives the lowered pool, so Set 2 isn't needed.
 
 2. In **Seepage** mode, click **Transient** in the Inputs dock. Rename the first series `pool`, and enter the schedule: full pool for 5 days, then 52 ft of drawdown over 52 days.
 
