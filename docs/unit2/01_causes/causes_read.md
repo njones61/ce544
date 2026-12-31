@@ -26,4 +26,8 @@ The lectures cover what you need. For more depth, these chapters of the textbook
 <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLJtjkjgQB3Eg" title="Causes of Slope Failure" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-<!-- Video: add the Shear Strength playlist embed here when it is recorded. -->
+**Shear Strength Review** (34 minutes, in two parts that the player runs in order)
+
+<div class="video">
+<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLQuBpnYl7ODU" title="Shear Strength Review" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
